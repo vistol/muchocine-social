@@ -5,31 +5,76 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — el primer tráiler de la historia en superar 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
+          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones; ningún tráiler cinematográfico lo había logrado antes",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
           "engagement_aprox": 1000000000,
           "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
+          "titulo": "Scary Movie 2026 arrasa en redes: 653 millones de alcance social y récord de franquicia con $55M de apertura",
+          "actor_pelicula": "Scary Movie (2026)",
+          "motivo": "Campaña viral con 653M de impresiones en TikTok, Instagram y X; Brenda y Cindy vuelven y el fandom explota con memes y vídeos de reacción que dominan las tendencias globales",
+          "url": "https://www.tiktok.com/discover/scary-movie-6-cyndi-h-brenda",
+          "engagement_aprox": 80000000,
+          "cuentas_clave": ["@MarlonWayans", "@AnnaFaris", "@ReginaHall"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Toy Story 5 en cines: el meme de Woody calvo arrasa y las preventas marcan el récord absoluto de Pixar (17,5M$)",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "El tráiler que muestra a Woody con calva dispara la nostalgia de una generación entera; el reel supera millones de comentarios y las preventas marcan el mejor inicio de la franquicia",
+          "url": "https://www.instagram.com/reel/DVEFRrAgl0t/",
+          "engagement_aprox": 50000000,
+          "cuentas_clave": ["@Pixar", "@DisneyAnimation"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "Spider-Man: Brand New Day Tráiler 2 — el Hulk se transforma ante Peter Parker y la reacción es masiva",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "El segundo tráiler filtrado antes de su estreno oficial (17 junio) provoca la mayor oleada de reacciones del verano; 1 millón de vistas en menos de una hora en YouTube",
+          "url": "https://www.youtube.com/watch?v=CkZdnjd3Gzw",
+          "engagement_aprox": 20000000,
+          "cuentas_clave": ["@TomHolland1996", "@Zendaya", "@MarkRuffalo"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Backrooms Jockey': el meme que arrasa en TikTok — espectadores gritan en sala replicando el viral de Minecraft Movie",
           "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
+          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' al ver entrar a Clark al liminal space; el vídeo de @lachlanbuchn supera 1M de likes en Instagram en 24h y se extiende a todas las redes",
           "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
-          "engagement_aprox": 30000000,
+          "engagement_aprox": 15000000,
           "cuentas_clave": ["@A24", "@kanepixels"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
-          "fuente": "X"
+          "titulo": "Shrek 5 tráiler: el rediseño hiperrealista de los personajes divide internet con miles de memes de 'horrible todo'",
+          "actor_pelicula": "Shrek 5",
+          "motivo": "El tráiler publicado el 16 de junio desata una guerra de memes: los fans acusan al nuevo diseño de hacer irreconocibles a Shrek, Fiona y Burro; Zendaya se une al reparto",
+          "url": "https://www.youtube.com/watch?v=I9-wXs4KtrU",
+          "engagement_aprox": 12000000,
+          "cuentas_clave": ["@Zendaya", "@DreamWorksAnimation"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Jennifer Lopez: la escena del bikini de 'Office Romance' se vuelve viral y lleva la comedia al #1 de Netflix",
+          "actor_pelicula": "Office Romance",
+          "motivo": "Un momento de guardarropa en la playa incendia TikTok e Instagram; la comedia romántica de JLo se convierte en la película más vista de Netflix en su primer día (5 junio)",
+          "url": "https://www.youtube.com/watch?v=11gcNa-TBRA",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@JLo", "@Netflix"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Sebastian Stan en Cannes: 'América está en un lugar muy malo' — la polémica antiTrump explota en redes",
+          "actor_pelicula": "Fjord",
+          "motivo": "El actor de Fjord critica a Trump en la rueda de prensa de Cannes; el vídeo se viraliza en X y YouTube con respuestas inflamadas de ambos bandos y millones de impresiones",
+          "url": "https://www.youtube.com/watch?v=g7_nw63UO_w",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@SebastianStan", "@festival_cannes"],
+          "fuente": "YouTube"
         }
       ]
     },
@@ -38,30 +83,66 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "Spider-Man: Brand New Day — tráiler 2 oficial: estreno el 31 de julio de 2026",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
+          "motivo": "Tom Holland, Zendaya y Mark Ruffalo en el MCU donde nadie recuerda a Peter Parker; el tráiler se filtra y bate 1M de vistas en una hora con la sorpresa del Hulk",
+          "url": "https://www.youtube.com/watch?v=CkZdnjd3Gzw",
+          "engagement_aprox": 20000000,
           "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
+          "titulo": "Toy Story 5 — ya en cines (19 junio): $17,5M en preventas récord y proyecciones de $160-175M de apertura",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "Pixar regresa con Woody calvo, Buzz y la amenaza digital (tableta Lilypad); las preventas marcan el mejor inicio de la franquicia y apuntan al mayor estreno animado de 2026",
+          "url": "https://www.youtube.com/watch?v=hQL8Bwxb_vY",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@Pixar", "@TomHanks", "@TimAllen"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en YouTube llega al cine con $250M en taquilla mundial",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "A24 adapta el creepypasta más famoso de internet con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; en cines desde el 29 de mayo y fenómeno cultural con el meme 'Jockey'",
           "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
+          "engagement_aprox": 10000000,
           "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
+          "titulo": "Scary Movie 2026 — tráiler oficial: Brenda y Cindy vuelven y rompen el récord de la franquicia con $105M mundial",
+          "actor_pelicula": "Scary Movie (2026)",
+          "motivo": "Marlon Wayans, Anna Faris y Regina Hall regresan en el reboot 26 años después; mejor apertura de la saga y campaña viral que adapta memes de TikTok para cada mercado",
+          "url": "https://www.youtube.com/watch?v=LDGuRd4ScjI",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@MarlonWayans", "@AnnaFaris"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Disclosure Day (Spielberg) — tráiler final: Emily Blunt y los OVNIs protagonizan el regreso del rey del sci-fi (en cines 12 junio)",
+          "actor_pelicula": "Disclosure Day",
+          "motivo": "El tráiler final de la nueva película de Steven Spielberg acumula 4,3M de vistas en 24h; primeras reacciones la señalan como su mejor trabajo en más de una década",
+          "url": "https://www.youtube.com/watch?v=B3FHIY2zfc4",
+          "engagement_aprox": 4000000,
+          "cuentas_clave": ["@EmilyBlunt"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Shrek 5 — tráiler oficial: Zendaya como hija de Shrek y Fiona; nueva animación polémica, estreno diciembre 2027",
+          "actor_pelicula": "Shrek 5",
+          "motivo": "DreamWorks revela el tráiler el 16 de junio con la vuelta de Mike Myers, Cameron Diaz y Eddie Murphy; el debate sobre la nueva animación hiperrealista domina las redes",
+          "url": "https://www.youtube.com/watch?v=I9-wXs4KtrU",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@Zendaya", "@DreamWorksAnimation", "@MikeMyers"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Masters of the Universe — apertura decepcionante: el meme de Skeletor fue viral pero $29,3M no cubrieron las expectativas",
+          "actor_pelicula": "Masters of the Universe (2026)",
+          "motivo": "Nicholas Galitzine y Jared Leto en el reboot de He-Man con $200M de presupuesto; el meme 'Skeletor Facts' fue lo más viral de la campaña pero la taquilla defrauda",
+          "url": "https://www.youtube.com/watch?v=rJSmz-zhDxE",
+          "engagement_aprox": 2500000,
+          "cuentas_clave": ["@NicholasGalitzine", "@JaredLeto"],
           "fuente": "YouTube"
         }
       ]
@@ -71,21 +152,30 @@
       "label": "Festivales",
       "posts": [
         {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
+          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segunda Palme y 10 minutos de ovación",
           "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
+          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve conquista la Palme d'Or en la 79ª edición; Letterboxd lo anuncia en X con enorme repercusión en la comunidad cinéfila",
           "url": "https://x.com/letterboxd/status/2058272365474185316",
           "engagement_aprox": 200000,
           "cuentas_clave": ["@letterboxd", "@festival_cannes"],
           "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
+          "titulo": "Sebastian Stan arremete contra Trump en Cannes: polémica viral sobre Fjord y la ovación de 10 minutos",
+          "actor_pelicula": "Fjord",
+          "motivo": "El actor protagonista de Fjord critica a Trump en la rueda de prensa más seguida de Cannes 2026; reacción polarizante en X, YouTube y TikTok con millones de impresiones globales",
+          "url": "https://www.youtube.com/watch?v=g7_nw63UO_w",
+          "engagement_aprox": 500000,
+          "cuentas_clave": ["@SebastianStan", "@festival_cannes"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "7 Palmas de Oro consecutivas para NEON: el hilo viral en X que resume la racha histórica de Parásitos a Fjord",
           "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
+          "motivo": "Ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo detalla la racha de NEON desde 2019 y genera decenas de miles de interacciones en la comunidad cinéfila de X",
           "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
+          "engagement_aprox": 80000,
+          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
           "fuente": "X"
         }
       ]
@@ -95,13 +185,31 @@
       "label": "Streaming",
       "posts": [
         {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
+          "titulo": "Jennifer Lopez arrasa en Netflix: 'Office Romance' #1 el primer día con la escena del bikini como catalizador viral",
+          "actor_pelicula": "Office Romance",
+          "motivo": "La comedia romántica de JLo y Brett Goldstein se estrena el 5 de junio y ocupa el #1 de Netflix en su primer día; la escena del bikini viral en Instagram e TikTok impulsa la audiencia",
+          "url": "https://www.youtube.com/watch?v=11gcNa-TBRA",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@JLo", "@Netflix"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: el fenómeno español de 4M espectadores y 30M€ en streaming",
           "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
+          "motivo": "Netflix España anuncia el estreno en streaming del mayor taquillazo del cine español de 2026; el anuncio se convierte en tendencia en España y dispara la expectación en redes",
           "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
           "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
           "fuente": "YouTube"
+        },
+        {
+          "titulo": "Avatar: Fire & Ash ya en streaming en Disney+ y HBO Max: el tercer Cameron disponible en casa a partir de junio",
+          "actor_pelicula": "Avatar: Fire & Ash",
+          "motivo": "El tercer Avatar, que recaudó $1,4B en cines en diciembre 2025, aterrizará en streaming en junio 2026; el anuncio desata debate sobre qué plataforma lo tiene disponible",
+          "url": "https://www.facebook.com/decider/posts/is-avatar-fire-and-ash-streaming-on-netflix-or-disney/1318701126939973/",
+          "engagement_aprox": 2000000,
+          "cuentas_clave": ["@DisneyPlus", "@JamesCameron"],
+          "fuente": "Facebook"
         }
       ]
     }
@@ -110,15 +218,23 @@
     "people": [
       "Tom Holland",
       "Zendaya",
+      "Mark Ruffalo",
       "Kane Parsons",
       "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
-      "Cristian Mungiu",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Renate Reinsve",
+      "Cristian Mungiu",
+      "Jennifer Lopez",
+      "Brett Goldstein",
+      "Nicholas Galitzine",
+      "Jared Leto",
+      "Emily Blunt",
+      "Steven Spielberg",
+      "Marlon Wayans",
+      "Anna Faris",
+      "Santiago Segura",
+      "Tom Hanks"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026"]
   }
 }
