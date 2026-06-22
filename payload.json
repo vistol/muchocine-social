@@ -7,29 +7,83 @@
         {
           "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
+          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) — primer tráiler cinematográfico en superar el billón; bate al anterior récord de Deadpool & Wolverine (365M en 24h)",
+          "url": "https://www.youtube.com/watch?v=w1woC7kqFcM",
           "engagement_aprox": 1000000000,
           "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
+          "titulo": "Toy Story 5 arrasa en su estreno: $160M domésticos y $312M mundiales — mayor apertura de 2026 y segunda mejor de la animación",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "La quinta entrega de Pixar bate todos los récords de la saga y logra el mayor debut doméstico del año 2026; segunda mejor apertura de la historia del cine de animación, solo por detrás de Los Increíbles 2",
+          "url": "https://www.youtube.com/watch?v=UV7Ht-R3ICY",
+          "engagement_aprox": 80000000,
+          "cuentas_clave": ["@Pixar", "@DisneyAnimation"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Taylor Swift 'I Knew It, I Knew You': rompe el récord Spotify de mayor canción country en un día y debuta #1 en Billboard Global 200",
+          "actor_pelicula": "Toy Story 5 / Taylor Swift",
+          "motivo": "La canción original de Taylor Swift para Toy Story 5 es el mayor single country en un solo día en Spotify y el mayor single de banda sonora en Apple Music de 2026; escrita en un día tras ver la película",
+          "url": "https://www.tiktok.com/@pixar/video/7646491074118110478",
           "engagement_aprox": 30000000,
+          "cuentas_clave": ["@taylorswift13", "@pixar"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Shrek 5 teaser desata el caos: DreamWorks cierra los comentarios en YouTube tras el aluvión de críticas al nuevo estilo de animación",
+          "actor_pelicula": "Shrek 5",
+          "motivo": "El teaser del 16 de junio genera un backlash masivo — los fans comparan la nueva animación con 'IA slop' y piden un rediseño al estilo Sonic; DreamWorks desactiva los comentarios en el canal oficial de YouTube",
+          "url": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@DreamWorksAnimation"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Kane Parsons tiene 20 años': el meme del director de Backrooms que arrasa en TikTok y X con millones de interacciones",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "Los memes con la foto carnet del director y citas absurdas inventadas parodian la cobertura mediática obsesionada con su juventud; el formato se viraliza exponencialmente en X y TikTok",
+          "url": "https://www.tiktok.com/discover/who-is-kane-parsons-and-why-is-he-trending",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@kanepixels", "@A24"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "House of the Dragon S3: la Batalla del Tragadero vuelca X con miles de 'Absolute Cinema' en menos de una hora del estreno",
+          "actor_pelicula": "House of the Dragon (Temporada 3)",
+          "motivo": "El primer episodio de la temporada 3 en HBO Max el 22 de junio genera reacciones masivas — la guerra de dragones domina trending topics en X e Instagram durante horas",
+          "url": "https://www.youtube.com/watch?v=0JlMjgqduVw",
+          "engagement_aprox": 4000000,
+          "cuentas_clave": ["@HouseofDragon", "@HBO"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine de A24 arrasa en TikTok con millones de interacciones",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; A24 documenta el fenómeno en su TikTok oficial con contenido detrás de cámaras",
+          "url": "https://www.tiktok.com/@a24/video/7652011566786776351",
+          "engagement_aprox": 3000000,
           "cuentas_clave": ["@A24", "@kanepixels"],
           "fuente": "TikTok"
         },
         {
           "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
           "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
+          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo en X incluye Titane, Triangle of Sadness, Anatomy of a Fall, Anora, It Was Just an Accident y Fjord",
           "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
+          "engagement_aprox": 600000,
+          "cuentas_clave": ["@VRFridayMatinee", "@NeonRated", "@letterboxd"],
           "fuente": "X"
+        },
+        {
+          "titulo": "'Kane Parsons Is 20 Years Old': el vídeo viral en YouTube que resume el fenómeno del joven director de Backrooms",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "El vídeo viral en YouTube que resume el meme de Kane Parsons acumula cientos de miles de vistas; refleja el fenómeno generado por el director más joven en la historia de A24",
+          "url": "https://www.youtube.com/watch?v=mvknOEVl_DQ",
+          "engagement_aprox": 500000,
+          "cuentas_clave": ["@kanepixels", "@A24"],
+          "fuente": "YouTube"
         }
       ]
     },
@@ -38,30 +92,75 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "Spider-Man: Brand New Day — tráiler oficial 2: Tom Holland y Zendaya en el UCM donde nadie recuerda a Peter Parker",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
+          "motivo": "El segundo tráiler amplía el universo del nuevo Spider-Man — Tom Holland, Zendaya, Mark Ruffalo, Sadie Sink y Jon Bernthal; estreno en cines el 31 de julio de 2026",
+          "url": "https://www.youtube.com/watch?v=Suzk_trVz5Y",
           "engagement_aprox": 1000000000,
           "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
-          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
+          "titulo": "Spider-Man: Brand New Day — tráiler oficial 1 (HD): el tráiler más visto de la historia del cine (718,6M en 24h)",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "El tráiler lanzado en marzo de 2026 se convierte en el más visto de la historia — 718,6 millones de vistas en 24 horas, batiendo el récord absoluto de cualquier tráiler cinematográfico",
+          "url": "https://www.youtube.com/watch?v=8TZMtslA3UY",
+          "engagement_aprox": 900000000,
+          "cuentas_clave": ["@SpiderManMovie", "@SonyPictures"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
+          "titulo": "Toy Story 5 — tráiler oficial Pixar: Woody, Buzz y el regreso del alma de la franquicia, ya en cines desde el 19 de junio",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "El tráiler oficial de la quinta entrega logra 142 millones de vistas en las primeras 24 horas del teaser; Tom Hanks, Tim Allen y Joan Cusack regresan con Taylor Swift en los créditos finales",
+          "url": "https://www.youtube.com/watch?v=UV7Ht-R3ICY",
+          "engagement_aprox": 142000000,
+          "cuentas_clave": ["@Pixar", "@DisneyAnimation"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms — tráiler oficial A24: el creepypasta más famoso de internet llega a la gran pantalla con Chiwetel Ejiofor",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "A24 adapta el creepypasta de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; en cines desde el 29 de mayo con más de $250M recaudados mundialmente",
+          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
+          "engagement_aprox": 25000000,
+          "cuentas_clave": ["@A24", "@kanepixels", "@ChiwetelEjiofor"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Shrek 5 — teaser oficial DreamWorks: polémico rediseño de animación que divide a los fans en todo el mundo",
+          "actor_pelicula": "Shrek 5",
+          "motivo": "El teaser del 16 de junio presenta un estilo visual radicalmente diferente que enfrenta a fans del original con DreamWorks; Mike Myers, Cameron Diaz, Eddie Murphy y Zendaya en el elenco; verano 2027",
+          "url": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@DreamWorksAnimation"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Taylor Swift anuncia 'I Knew It, I Knew You' de Toy Story 5 en TikTok oficial de Pixar: 228.000 likes inmediatos",
+          "actor_pelicula": "Toy Story 5 / Taylor Swift",
+          "motivo": "El post de Pixar en TikTok anunciando el video de Taylor Swift genera 228.000 likes inmediatos; la canción fue escrita en menos de un día tras ver Toy Story 5 por primera vez",
+          "url": "https://www.tiktok.com/@pixar/video/7646491074118110478",
+          "engagement_aprox": 6000000,
+          "cuentas_clave": ["@pixar", "@taylorswift13"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "House of the Dragon Temporada 3 — tráiler final oficial HBO Max: la Danza de Dragones estalla el 22 de junio",
+          "actor_pelicula": "House of the Dragon (Temporada 3)",
+          "motivo": "El tráiler final anticipa el conflicto más sangriento de la saga con Emma D'Arcy y Matt Smith; temporada de 8 episodios con estreno el 22 de junio en HBO Max",
+          "url": "https://www.youtube.com/watch?v=0JlMjgqduVw",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@HouseofDragon", "@HBO"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Torrente Presidente — anuncio oficial Netflix España: el fenómeno español de 4 millones de espectadores llega el 26 de junio",
           "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
+          "motivo": "Netflix España anuncia el estreno de la película de Santiago Segura con 30M€ en taquilla — la española más vista en once años llega a la plataforma el 26 de junio de 2026",
+          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
           "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
           "fuente": "YouTube"
         }
       ]
@@ -73,20 +172,38 @@
         {
           "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
           "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
+          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición de Cannes; Letterboxd lo anuncia en X con gran repercusión en la comunidad cinéfila",
           "url": "https://x.com/letterboxd/status/2058272365474185316",
           "engagement_aprox": 200000,
           "cuentas_clave": ["@letterboxd", "@festival_cannes"],
           "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
+          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral en X",
+          "actor_pelicula": "Fjord / NEON Films",
+          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019: Parásitos, Titane, Triangle of Sadness, Anatomy of a Fall, Anora, It Was Just an Accident y Fjord — una racha sin precedentes en la historia de Cannes",
           "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
+          "engagement_aprox": 150000,
+          "cuentas_clave": ["@VRFridayMatinee", "@NeonRated"],
           "fuente": "X"
+        },
+        {
+          "titulo": "Fjord gana la Palma de Oro — Letterboxd anuncia el gran ganador de Cannes 2026 en Instagram",
+          "actor_pelicula": "Fjord",
+          "motivo": "El post oficial de Letterboxd en Instagram anunciando la Palme d'Or de Fjord acumula miles de comentarios de la comunidad cinéfila internacional celebrando el segundo galardón de Mungiu",
+          "url": "https://www.instagram.com/p/DYsXUb5FC-P/",
+          "engagement_aprox": 100000,
+          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "Cannes 2026 — Letterboxd pregunta en Instagram: ¿quién ganará la Palma de Oro? El reel previo al palmarés se hace viral",
+          "actor_pelicula": "Cannes 2026",
+          "motivo": "El reel de Letterboxd previo a la ceremonia de clausura genera miles de comentarios prediciendo al ganador; el debate cinéfilo sobre los favoritos activa la comunidad en Instagram",
+          "url": "https://www.instagram.com/reel/DYpa0vODxjc/",
+          "engagement_aprox": 50000,
+          "cuentas_clave": ["@letterboxd"],
+          "fuente": "Instagram"
         }
       ]
     },
@@ -95,13 +212,40 @@
       "label": "Streaming",
       "posts": [
         {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
+          "titulo": "House of the Dragon Temporada 3 debuta en HBO Max: 'Absolute Cinema' arrasa en X durante horas",
+          "actor_pelicula": "House of the Dragon (Temporada 3)",
+          "motivo": "El primer episodio de la temporada 3 en HBO Max el 22 de junio genera reacciones masivas — la Batalla del Tragadero domina trending topics en X e Instagram; los fans califican la batalla de dragones como la mejor escena de la saga",
+          "url": "https://www.youtube.com/watch?v=e96HaqR0mjM",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@HouseofDragon", "@HBO", "@hbomax"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: el mayor taquillazo del cine español de 2026 aterriza en streaming",
           "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
+          "motivo": "La comedia de Santiago Segura con 4 millones de espectadores y 30M€ en taquilla llega a Netflix España el 26 de junio — cuarto mayor éxito de la historia del cine español en salas",
           "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
           "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
           "fuente": "YouTube"
+        },
+        {
+          "titulo": "'I Knew It, I Knew You' de Taylor Swift bate el récord Spotify: mayor canción country en streaming en un solo día",
+          "actor_pelicula": "Toy Story 5 / Taylor Swift",
+          "motivo": "La canción de créditos de Toy Story 5 es el mayor single country en un día en Spotify y el mayor de banda sonora en Apple Music de 2026; millones de Swifties inundan TikTok de reacciones",
+          "url": "https://www.tiktok.com/@raventalksaboutit/video/7647968348952661261",
+          "engagement_aprox": 2000000,
+          "cuentas_clave": ["@taylorswift13", "@Spotify"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Backrooms (A24): los fans recrean el espacio liminal en TikToks virales que superan millones de vistas",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "El fenómeno A24 de Kane Parsons inspira una oleada de TikToks con recreaciones de los pasillos infinitos; el canal oficial de A24 documenta el fenómeno con contenido detrás de cámaras",
+          "url": "https://www.tiktok.com/@a24/video/7652011566786776351",
+          "engagement_aprox": 1000000,
+          "cuentas_clave": ["@A24", "@kanepixels"],
+          "fuente": "TikTok"
         }
       ]
     }
@@ -110,15 +254,22 @@
     "people": [
       "Tom Holland",
       "Zendaya",
+      "Taylor Swift",
       "Kane Parsons",
       "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
       "Cristian Mungiu",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Renate Reinsve",
+      "Santiago Segura",
+      "Steven Spielberg",
+      "Emily Blunt",
+      "Emma D'Arcy",
+      "Matt Smith",
+      "Mark Ruffalo",
+      "Sadie Sink",
+      "Mike Myers",
+      "Cameron Diaz"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026", "Festival de Cannes 79ª edición"]
   }
 }
