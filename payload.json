@@ -5,30 +5,93 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
+          "motivo": "718,6 millones de vistas en 24 horas (récord absoluto) y cruzó el millar de millones en solo 4 días; ningún tráiler cinematográfico lo había logrado antes en ninguna plataforma",
+          "url": "https://www.youtube.com/watch?v=aBlsrtxuwss",
+          "engagement_aprox": 1100000000,
           "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
+          "titulo": "Taylor Swift debuta #1 en el Hot 100 con 'I Knew It, I Knew You' antes del estreno de Toy Story 5",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "La canción original compuesta por Swift para Pixar entra directamente al número 1 global antes del estreno del 19 de junio, batiendo récords de streaming de canción de película en Spotify y Apple Music",
+          "url": "https://www.tiktok.com/@taylornation/video/7646489967161625887",
           "engagement_aprox": 30000000,
-          "cuentas_clave": ["@A24", "@kanepixels"],
+          "cuentas_clave": ["@taylornation", "@Pixar"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
+          "titulo": "Bad Bunny como 'Pizza con Gafas de Sol' en Toy Story 5 revienta TikTok e Instagram",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "El inesperado cameo del reguetonero como un juguete pizza con gafas se convierte en el personaje más viral de Pixar en años; miles de vídeos de reacción inundan TikTok en horas",
+          "url": "https://www.tiktok.com/@pixar/video/7646491074118110478",
+          "engagement_aprox": 12000000,
+          "cuentas_clave": ["@pixar", "@badbunnypr"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "'Backrooms Jockey': el meme de sala de cine que arrasa en TikTok — espectadores gritan durante los pases de A24",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons ya supera los $277M en taquilla mundial",
+          "url": "https://www.tiktok.com/@a24/video/7610431970979417357",
+          "engagement_aprox": 6500000,
+          "cuentas_clave": ["@A24", "@thebackrooms_movie"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Backrooms se convierte en la película más taquillera de la historia de A24 con $277,5M mundiales",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "Debut de $81M en EE.UU. —el mayor de A24— y Kane Parsons, 20 años, se convierte en el director más joven en alcanzar el #1 en la taquilla estadounidense con una ópera prima",
+          "url": "https://www.tiktok.com/@fandango/video/7623453863412075807",
+          "engagement_aprox": 5300000,
+          "cuentas_clave": ["@A24", "@fandango"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Disclosure Day: 'el mejor Spielberg en más de veinte años' dispara el Oscar buzz de Emily Blunt en redes",
+          "actor_pelicula": "Disclosure Day",
+          "motivo": "La ciencia ficción de Spielberg recibe reacciones unánimes en X y TikTok alabando a Emily Blunt; 84% en Rotten Tomatoes y más de $160M mundiales desde su estreno el 12 de junio",
+          "url": "https://www.youtube.com/watch?v=B3FHIY2zfc4",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@UniversalPictures", "@EmilyBlunt"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Supergirl — primeras reacciones: 'Milly Alcock es la Kara perfecta' y Jason Momoa como Lobo arrasa antes del 26 de junio",
+          "actor_pelicula": "Supergirl: Woman of Tomorrow",
+          "motivo": "Las primeras críticas coinciden en que Alcock nació para el papel; el tono Mad Max del universo DC genera expectación masiva en redes a días del estreno del 26 de junio",
+          "url": "https://www.instagram.com/reel/DOYAiNeE7N8/",
+          "engagement_aprox": 1500000,
+          "cuentas_clave": ["@MillyAlcock", "@DCStudios"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "Scary Movie 6 desata el debate generacional: la Gen Z descubre la saga por primera vez y se divide en redes",
+          "actor_pelicula": "Scary Movie 6",
+          "motivo": "El regreso de Marlon Wayans, Anna Faris y Regina Hall 26 años después divide a la Gen Z entre los que lo aman y los que nunca vieron las originales; el debate explota en Facebook y TikTok",
+          "url": "https://www.facebook.com/thenetflixmemes/posts/gen-z-is-already-debating-scary-movie-6-after-its-first-trailer-went-viral-onlin/1254166243515097/",
+          "engagement_aprox": 500000,
+          "cuentas_clave": ["@MarloWayans", "@AnnaFaris"],
+          "fuente": "Facebook"
+        },
+        {
+          "titulo": "Nicholas Galitzine He-Man — foto shirtless viral en Instagram con +385K likes: 'no me reconocía a mí mismo'",
+          "actor_pelicula": "Masters of the Universe",
+          "motivo": "La espectacular transformación física de Galitzine para He-Man causa sensación en redes; el actor reveló que entrenaba 3 horas en ayunas para lograr el físico del príncipe Adam",
+          "url": "https://www.instagram.com/p/DT3b-DTDuAi/",
+          "engagement_aprox": 385000,
+          "cuentas_clave": ["@nicholasgalitzine", "@mastersoftheuniversemovie"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "Fjord gana la Palma de Oro en Cannes 2026 y NEON encadena 7 Palmes d'Or consecutivas — Letterboxd lo anuncia en X",
           "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
+          "motivo": "Cristian Mungiu logra su segunda Palme d'Or con el drama noruego-rumano protagonizado por Sebastian Stan y Renate Reinsve; la racha de NEON desde Parásitos (2019) a Fjord (2026) es sin precedentes en la historia del festival",
+          "url": "https://x.com/letterboxd/status/2058272365474185316",
+          "engagement_aprox": 200000,
+          "cuentas_clave": ["@letterboxd", "@neonrated"],
           "fuente": "X"
         }
       ]
@@ -38,69 +101,93 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
-          "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
-          "fuente": "YouTube"
-        },
-        {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
+          "titulo": "Backrooms — tráiler oficial A24: el horror de internet llega a la gran pantalla con Chiwetel Ejiofor",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; estrenada el 29 de mayo es ya la película más taquillera de la historia del estudio",
           "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
           "engagement_aprox": 25000000,
           "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
+          "titulo": "Spider-Man: Brand New Day — nuevo tráiler 2 con Tom Holland vs. Hulk de Ruffalo, estreno el 31 de julio",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "El segundo tráiler lanzado el 17 de junio muestra el enfrentamiento entre Spider-Man y el Hulk de Mark Ruffalo; acumuló 1 millón de vistas en menos de una hora",
+          "url": "https://www.youtube.com/watch?v=hEXZslPBIG8",
+          "engagement_aprox": 20000000,
+          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
-          "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
+          "titulo": "Toy Story 5 — tráiler oficial Pixar: Bad Bunny, Taylor Swift y Woody calvo revolucionan la franquicia",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "El tráiler oficial desvela el personaje de Bad Bunny 'Pizza con Gafas de Sol' y la canción de Taylor Swift; la película abre el 19 de junio con el mayor estreno de animación de 2026",
+          "url": "https://www.youtube.com/watch?v=c51ND9Hdbw0",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@Pixar", "@DisneyStudios"],
+          "fuente": "YouTube"
+        },
         {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
+          "titulo": "Star Wars: The Mandalorian & Grogu — tráiler oficial: Pedro Pascal y Grogu debutan en la gran pantalla con Sigourney Weaver",
+          "actor_pelicula": "The Mandalorian and Grogu",
+          "motivo": "El tráiler oficial de Disney/Lucasfilm revela a Sigourney Weaver como antagonista de Din Djarin y Grogu en su salto al cine; estrenada el 22 de mayo en IMAX",
+          "url": "https://www.youtube.com/watch?v=_pa1KLXuW0Y",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@StarWars", "@PedroPascal"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Supergirl: Woman of Tomorrow — tráiler oficial: Milly Alcock llega al universo DC el 26 de junio",
+          "actor_pelicula": "Supergirl: Woman of Tomorrow",
+          "motivo": "El tráiler oficial de DC muestra a Kara Zor-El en una aventura espacial de tono Mad Max con Jason Momoa como Lobo; Craig Gillespie dirige el primer gran estreno del nuevo universo DC en 2026",
+          "url": "https://www.youtube.com/watch?v=s1-pfiVMKAs",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@DCStudios", "@MillyAlcock"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Masters of the Universe — tráiler final oficial: Nicholas Galitzine es He-Man y Jared Leto es Skeletor",
+          "actor_pelicula": "Masters of the Universe",
+          "motivo": "El tráiler final de Amazon MGM revela el aspecto de Skeletor (Jared Leto) y el físico de Galitzine; la película debuta el 5 de junio con críticas que la llaman 'la mayor sorpresa de 2026'",
+          "url": "https://www.youtube.com/watch?v=abKyfYqAZYs",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@nicholasgalitzine", "@AmazonMGM"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Día D (Disclosure Day) — tráiler oficial en español: Spielberg vuelve a la ciencia ficción con Emily Blunt",
+          "actor_pelicula": "Disclosure Day",
+          "motivo": "El tráiler oficial de Universal revela la trama de la meteoróloga que comienza a hablar en lengua alienígena; Spielberg y David Koepp juntos de nuevo en el thriller de ciencia ficción del año",
+          "url": "https://www.youtube.com/watch?v=NX_RNtnV7q0",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@UniversalPictures", "@EmilyBlunt"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Scary Movie 6 — tráiler oficial: el Core Four regresa 26 años después para parodiar Backrooms, Minecraft y más",
+          "actor_pelicula": "Scary Movie 6",
+          "motivo": "El tráiler oficial confirma el regreso de Marlon Wayans, Anna Faris y Regina Hall parodiando los grandes éxitos del cine de terror reciente incluyendo Backrooms; en cines desde el 5 de junio",
+          "url": "https://www.youtube.com/watch?v=ra1g0udaQxA",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@MarloWayans", "@AnnaFaris"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español de 30M€ y 4M de espectadores llega a Netflix el 26 de junio",
           "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "motivo": "La comedia de Santiago Segura se convierte en el cuarto mayor éxito de la historia del cine español con 4 millones de espectadores; el anuncio de Netflix España el 26 de junio dispara la expectación en redes",
+          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
+          "engagement_aprox": 2000000,
+          "cuentas_clave": ["@SantiagoSegura", "@NetflixES"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "La bola negra — teaser tráiler Cannes 2026: Penélope Cruz y Glenn Close en la película de Los Javis premiada en Cannes",
+          "actor_pelicula": "La bola negra",
+          "motivo": "El teaser del drama ganador del Premio a Mejor Dirección en Cannes 2026 presenta el reparto estelar (Penélope Cruz, Glenn Close, Guitarricadelafuente) del épico relato LGTBIQ+ inspirado en García Lorca; estreno el 25 de septiembre",
+          "url": "https://www.youtube.com/watch?v=ZtrJaaOduXg",
+          "engagement_aprox": 1000000,
+          "cuentas_clave": ["@losjavismola", "@MovistarPlus"],
           "fuente": "YouTube"
         }
       ]
@@ -110,15 +197,22 @@
     "people": [
       "Tom Holland",
       "Zendaya",
+      "Taylor Swift",
+      "Bad Bunny",
       "Kane Parsons",
-      "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
+      "Nicholas Galitzine",
+      "Emily Blunt",
+      "Milly Alcock",
       "Cristian Mungiu",
+      "Santiago Segura",
+      "Javier Calvo",
+      "Javier Ambrossi",
+      "Pedro Pascal",
+      "Jared Leto",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Jason Momoa",
+      "Penélope Cruz"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026"]
   }
 }
