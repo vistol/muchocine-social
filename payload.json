@@ -5,30 +5,93 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
           "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
+          "url": "https://www.youtube.com/watch?v=8TZMtslA3UY",
           "engagement_aprox": 1000000000,
           "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
-          "engagement_aprox": 30000000,
-          "cuentas_clave": ["@A24", "@kanepixels"],
+          "titulo": "'Obsession' arrasa en TikTok y taquilla: 334 millones de dólares mundiales y el fenómeno viral del terror de 2026",
+          "actor_pelicula": "Obsession",
+          "motivo": "Dirigida con solo 750.000 $ de presupuesto, el hashtag #ObsessionMovie suma más de 652.000 publicaciones en TikTok; se ha convertido en la película de terror con mejor ratio beneficio/coste en décadas",
+          "url": "https://www.tiktok.com/tag/obsessionmovie",
+          "engagement_aprox": 334000000,
+          "cuentas_clave": ["@FocusFeatures"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
+          "titulo": "'Toy Story 5' abre con 312 millones a nivel global: el mayor estreno de 2026, con Taylor Swift en los créditos",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "160 millones solo en EE. UU. convierten este estreno de Pixar en el segundo mayor debut animado de la historia; Taylor Swift canta el tema de cierre y desata reacciones virales en TikTok",
+          "url": "https://www.youtube.com/watch?v=pGJgpmGxn40",
+          "engagement_aprox": 312000000,
+          "cuentas_clave": ["@Pixar", "@Disney"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Backrooms' (A24) supera los 301 millones en taquilla con 1.100 millones de vistas en TikTok en 30 días",
+          "actor_pelicula": "Backrooms",
+          "motivo": "El mayor éxito de A24 de todos los tiempos: Kane Parsons, de 20 años, se convierte en el director más joven en llegar al número 1 del box office americano; el fandom de TikTok fue su motor",
+          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
+          "engagement_aprox": 301000000,
+          "cuentas_clave": ["@A24", "@kanepixels"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "El tráiler de 'Shrek 5' desata guerra en redes: fans rechazan masivamente el nuevo estilo de animación",
+          "actor_pelicula": "Shrek 5",
+          "motivo": "El primer tráiler oficial superó 1,2 millones de vistas en 4 horas pero recibió 93.000 dislikes frente a 63.000 likes; el debate sobre la animación 'demasiado limpia' inunda X y TikTok",
+          "url": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
+          "engagement_aprox": 50000000,
+          "cuentas_clave": ["@DreamWorksAnimation", "@Universal"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "El final de 'The Amazing Digital Circus' llega a Netflix y YouTube con récord histórico en cines Fathom",
+          "actor_pelicula": "The Amazing Digital Circus: The Last Act",
+          "motivo": "El episodio final (19 junio) del fenómeno de YouTube supera los 441M de vistas acumuladas del piloto; el estreno teatral recaudó 26,5 millones y batió el récord de Fathom Events",
+          "url": "https://www.youtube.com/watch?v=5YvzStBaays",
+          "engagement_aprox": 26500000,
+          "cuentas_clave": ["@Glitch", "@NetflixES"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Avatar: La leyenda de Aang' temporada 2 estrena hoy en Netflix con primeras reacciones explosivas en TikTok",
+          "actor_pelicula": "Avatar: The Last Airbender",
+          "motivo": "Los 7 episodios llegan esta madrugada (25 jun) con la llegada de Toph Beifong; las previas dicen que supera ampliamente a la primera temporada y TikTok ya está lleno de reacciones",
+          "url": "https://www.tiktok.com/discover/live-action-avatar-netflix-season-2",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@NetflixES", "@NetflixFilm"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Timothée Chalamet y Selena Gomez juntos en 'Not Alone' de Illumination: la bomba del Festival de Annecy",
+          "actor_pelicula": "Not Alone",
+          "motivo": "Chalamet avisó en su Instagram Story ('new movie announcement tmrw') y Illumination confirmó el lunes 22 jun: son los protagonistas de una comedia romántica animada sobre una invasión alienígena",
+          "url": "https://www.instagram.com/illumination/",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@Illumination", "@tchalamet", "@selenagomez"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "'Fjord' de Cristian Mungiu gana la Palme d'Or de Cannes 2026: Letterboxd reacciona en masa",
+          "actor_pelicula": "Fjord",
+          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve se lleva la Palma tras una ovación de 12 minutos; debate encendido en Letterboxd y X sobre la película más polémica de Cannes",
+          "url": "https://x.com/letterboxd/status/2058272365474185316",
+          "engagement_aprox": 200000,
+          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral que resume la racha histórica",
+          "actor_pelicula": "NEON Films",
+          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo en X arrasa entre la comunidad cinéfila con decenas de miles de interacciones",
           "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
           "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
+          "cuentas_clave": ["@neonrated", "@VRFridayMatinee", "@letterboxd"],
           "fuente": "X"
         }
       ]
@@ -38,70 +101,94 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "'Spider-Man: Brand New Day' — tráiler oficial: Tom Holland regresa en un UCM que lo olvidó todo, estreno 31 julio 2026",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
+          "motivo": "Tom Holland y Zendaya regresan junto a Sadie Sink, Jon Bernthal y Mark Ruffalo; la premisa arranca donde terminó No Way Home y el tráiler oficial ha batido todos los récords de vistas",
+          "url": "https://www.youtube.com/watch?v=8TZMtslA3UY",
           "engagement_aprox": 1000000000,
           "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
+          "titulo": "'Obsession' — tráiler oficial de Blumhouse: el fenómeno viral de terror que ha recaudado 334 millones de dólares",
+          "actor_pelicula": "Obsession",
+          "motivo": "Michael Johnston y Inde Navarrette protagonizan la historia de un juguete sobrenatural que otorga deseos con consecuencias terroríficas; llegó a cines el 15 de mayo y sigue liderando el box office",
+          "url": "https://www.youtube.com/watch?v=TaaDkbG3I7g",
+          "engagement_aprox": 334000000,
+          "cuentas_clave": ["@FocusFeatures", "@Blumhouse"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Toy Story 5' — tráiler final de Pixar: Woody y Buzz se enfrentan a la tecnología, ya en cines desde el 19 de junio",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "Tom Hanks, Tim Allen y Joan Cusack regresan con Zendaya como la voz de Felicia; Pixar plantea un conflicto generacional juguetes vs. tecnología en su secuela más esperada en décadas",
+          "url": "https://www.youtube.com/watch?v=pGJgpmGxn40",
+          "engagement_aprox": 312000000,
+          "cuentas_clave": ["@Pixar", "@Disney"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Backrooms' — tráiler oficial A24: el creepypasta de YouTube adaptado por Kane Parsons con Chiwetel Ejiofor",
           "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
+          "motivo": "El cortometrajista de YouTube Kane Parsons (20 años) debuta en largo con A24 y convierte su serie viral en la película más taquillera de la distribuidora; estreno 29 mayo con $301M recaudados",
           "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
+          "engagement_aprox": 301000000,
+          "cuentas_clave": ["@A24", "@kanepixels"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
+          "titulo": "'Disclosure Day' — tráiler oficial de Spielberg con Emily Blunt: el thriller de OVNIs del verano",
+          "actor_pelicula": "Disclosure Day",
+          "motivo": "Steven Spielberg dirige a Emily Blunt, Josh O'Connor y Colin Firth en su película de ciencia ficción más ambiciosa desde E.T.; más de 4,3 millones de vistas en 24 horas con el primer tráiler",
+          "url": "https://www.youtube.com/watch?v=WX5BxxhfZAE",
+          "engagement_aprox": 169000000,
+          "cuentas_clave": ["@EmilyBlunt", "@UniversalPictures"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Masters of the Universe' — tráiler final: He-Man vuelve al cine con Nicholas Galitzine e Idris Elba",
+          "actor_pelicula": "Masters of the Universe",
+          "motivo": "Travis Knight dirige la adaptación live-action con Nicholas Galitzine, Camila Mendes y Jared Leto; el marketing viral con el meme de '¿Qué pasa?' impulsó el estreno a 103 millones mundiales",
+          "url": "https://www.youtube.com/watch?v=rJSmz-zhDxE",
+          "engagement_aprox": 103000000,
+          "cuentas_clave": ["@AmazonMGMStudios", "@Mattel"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Shrek 5' — primer tráiler oficial: Shrek, Fiona y sus hijos adultos regresan, estreno en cines en 2027",
+          "actor_pelicula": "Shrek 5",
+          "motivo": "Estrenado el 21 de junio, el tráiler incluye a Mike Myers, Eddie Murphy, Cameron Diaz y Zendaya como la hija Felicia; el estilo de animación renovado ha generado miles de memes y debates en X",
+          "url": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
+          "engagement_aprox": 50000000,
+          "cuentas_clave": ["@DreamWorksAnimation", "@Universal"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Torrente, presidente' — tráiler oficial: Santiago Segura lidera la taquilla española con 30 millones de euros",
+          "actor_pelicula": "Torrente, presidente",
+          "motivo": "El mayor éxito del cine español de 2026 (4 millones de espectadores) llega a Netflix el 26 de junio; el tráiler original suma millones de visualizaciones y el debut en streaming promete nueva viralidad",
           "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
+          "engagement_aprox": 30000000,
+          "cuentas_clave": ["@SantiagoSegura", "@NetflixES"],
           "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
-          "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "titulo": "'The Amazing Digital Circus: The Last Act' — tráiler oficial Netflix del final de la serie fenómeno de YouTube",
+          "actor_pelicula": "The Amazing Digital Circus",
+          "motivo": "Episodios 8 y 9 llegaron a cines el 4 de junio (récord Fathom con 26,5M$) y el final de la serie se estrenó el 19 de junio en YouTube y Netflix con una hora de duración; TikTok explota con reacciones",
+          "url": "https://www.youtube.com/watch?v=5YvzStBaays",
+          "engagement_aprox": 26500000,
+          "cuentas_clave": ["@Glitch", "@NetflixES"],
           "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Not Alone' — Illumination anuncia el debut animado de Timothée Chalamet junto a Selena Gomez para 2027",
+          "actor_pelicula": "Not Alone",
+          "motivo": "Anunciada en el Festival de Annecy (22 jun), la comedia romántica alienígena de Illumination une a dos de los actores más populares del momento; estreno previsto el 16 de abril de 2027",
+          "url": "https://www.instagram.com/illumination/",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@Illumination", "@tchalamet", "@selenagomez"],
+          "fuente": "Instagram"
         }
       ]
     }
@@ -113,12 +200,17 @@
       "Kane Parsons",
       "Chiwetel Ejiofor",
       "Renate Reinsve",
-      "Mark Fischbach",
-      "Cristian Mungiu",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Cristian Mungiu",
+      "Timothée Chalamet",
+      "Selena Gomez",
+      "Santiago Segura",
+      "Nicholas Galitzine",
+      "Emily Blunt",
+      "Steven Spielberg",
+      "Idris Elba",
+      "Taylor Swift"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026", "Festival de Annecy 2026"]
   }
 }
