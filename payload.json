@@ -5,30 +5,93 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — el 2.º tráiler bate el récord semanal con 590 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
+          "motivo": "Lanzado el 17 de junio, el segundo tráiler del UCM acumula 590 M de vistas en su primera semana, convirtiéndose en el 2.º tráiler más visto de la historia; el hype en X, TikTok e Instagram es desbordante con el estreno el 31 de julio",
+          "url": "https://www.youtube.com/watch?v=3gAlCLVpePk",
+          "engagement_aprox": 590000000,
+          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
+          "titulo": "Toy Story 5 aplasta la taquilla de 2026: 160 M$ en EE.UU. y 312 M$ global en su primer fin de semana",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "El mayor debut animado de la historia de Disney/Pixar (2.º solo ante Los Increíbles 2) y la mayor apertura del año en EE.UU.; X y TikTok explotan con reacciones y CinemaScore A; la nostalgia multigeneracional genera conversación masiva",
+          "url": "https://www.youtube.com/watch?v=jdp9abDgvCU",
+          "engagement_aprox": 160000000,
+          "cuentas_clave": ["@Pixar", "@DisneyStudios"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Soy la mamá de Andy': el TikTok de Toy Story 5 que parte el corazón a los millennials arrasa con millones de vídeos",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "La tendencia 'Somewhere between Toy Story and Toy Story 5, I became Andy's mom' inunda TikTok con padres emocionados; en español 'tardé tanto en que saliera que ya soy la mamá de Andy' también revienta con millones de interacciones",
+          "url": "https://www.tiktok.com/discover/toy-story-5-andys-mom-trend",
+          "engagement_aprox": 50000000,
+          "cuentas_clave": ["@Pixar", "@DisneyStudios"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "'Backrooms Jockey': el meme de sala de cine heredero del Chicken Jockey de Minecraft arrasa en TikTok e Instagram",
           "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
+          "motivo": "El público grita '¡BACKROOMS JOCKEY!' cuando el protagonista entra en los Backrooms, replicando el meme de Minecraft Movie; el vídeo original de Lachlan Buchan en Instagram superó 1 M de vistas en 24 horas y se expande a todos los formatos",
+          "url": "https://www.tiktok.com/discover/backrooms-movie-chicken-jockey",
           "engagement_aprox": 30000000,
           "cuentas_clave": ["@A24", "@kanepixels"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
+          "titulo": "House of the Dragon T3: el meme del Sheepstealer y el polémico beso Aemond-Alicent explotan en X tras el estreno del 21 de junio",
+          "actor_pelicula": "House of the Dragon (T3)",
+          "motivo": "El premier en HBO Max desató dos tendencias virales en X: los memes de Rhaena sin control sobre Sheepstealer en la Batalla del Gollete, y las amenazas de boicot por la escena del beso entre Aemond y su madre Alicent",
+          "url": "https://www.youtube.com/watch?v=0JlMjgqduVw",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@HouseofDragon", "@HBO"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Supergirl (DCU): el vaso de Cinépolis que parece un juguete adulto se vuelve meme global y David Corenswet no puede disimular su incomodidad",
+          "actor_pelicula": "Supergirl (DCU)",
+          "motivo": "El coleccionable 3D de Cinépolis, cuya gabardina plástica desata interpretaciones subidas de tono, genera memes virales en X y TikTok; en la premiere, la reacción de David Corenswet (Superman) se dispara en redes el mismo día del estreno (26 junio)",
+          "url": "https://www.youtube.com/watch?v=UsdH9AKP2vU",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@DCStudios", "@MillyAlcock"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Torrente Presidente aterriza en Netflix el 26 de junio — la comedia española más taquillera en 11 años ya en streaming",
+          "actor_pelicula": "Torrente Presidente",
+          "motivo": "Netflix España estrena hoy la película de Santiago Segura que acumula 30 M€ y casi 4 M de espectadores en cines; el anuncio oficial genera nuevas oleadas de reacciones y vuelve a poner el fenómeno en el top de tendencias en España",
+          "url": "https://www.youtube.com/watch?v=j7Dq-GJzt8w",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Robert Pattinson se convierte en Chris Hansen en 'Primetime' (A24) y las redes arden de admiración",
+          "actor_pelicula": "Primetime (A24)",
+          "motivo": "En 63 segundos, Pattinson imita con precisión terrorífica la voz y los gestos del presentador de 'To Catch a Predator'; Newsweek confirma que el actor 'ha ido viral' por la transformación y el tráiler explota en YouTube y X",
+          "url": "https://www.youtube.com/watch?v=Yrfrf53ttYY",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@A24", "@RobertPattinson"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Digger — Tom Cruise e Iñárritu juntos por primera vez: el tráiler retrospectivo que el internet no esperaba",
+          "actor_pelicula": "Digger",
+          "motivo": "Warner Bros. lanza un tráiler retrospectivo de 2 minutos de la carrera de Cruise que desemboca en el teaser de su primera colaboración con Iñárritu, filmada en 35mm VistaVision; YouTube e X colapsan de expectación para el estreno del 2 de octubre",
+          "url": "https://www.youtube.com/watch?v=PN1AXYMIPUg",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@TomCruise", "@warnerbros"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "NEON logra su 7.ª Palma de Oro consecutiva con 'Fjord': el hilo viral que certifica la racha histórica de Cannes",
+          "actor_pelicula": "Fjord / NEON",
+          "motivo": "De Parásitos (2019) a Fjord (2026), el hilo documenta las 7 Palme d'Or seguidas de NEON y sigue siendo el más retuiteado en la comunidad cinéfila semanas después; ninguna distribuidora había conseguido algo similar en los 79 años del festival",
           "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
           "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
+          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
           "fuente": "X"
         }
       ]
@@ -38,69 +101,93 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "Spider-Man: Brand New Day — 2.º tráiler oficial (4K): Tom Holland y Zendaya en un mundo que olvidó a Peter Parker",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
+          "motivo": "El segundo tráiler (17 junio) suma 590 M de vistas en semana 1 — 2.º tráiler más visto de la historia; debutan Sadie Sink, Jon Bernthal (Punisher) y Mark Ruffalo (Hulk); estreno en cines el 31 de julio de 2026",
+          "url": "https://www.youtube.com/watch?v=3gAlCLVpePk",
+          "engagement_aprox": 590000000,
           "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
+          "titulo": "Toy Story 5 — ya en cines (19 junio): Jessie lidera la aventura con el mayor debut animado en la historia de Disney/Pixar",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "160 M$ en EE.UU. y 312 M$ global en su debut; supera el récord de la saga y anota la 2.ª mayor apertura animada de la historia; CinemaScore A y 93% de audiencia en RT; reacciones masivas en todas las redes",
+          "url": "https://www.youtube.com/watch?v=jdp9abDgvCU",
+          "engagement_aprox": 160000000,
+          "cuentas_clave": ["@Pixar", "@DisneyStudios"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "House of the Dragon T3 — tráiler final: la guerra de los dragones en HBO Max desde el 21 de junio",
+          "actor_pelicula": "House of the Dragon (T3)",
+          "motivo": "8 episodios con la Batalla del Gollete en el primer capítulo; Rhaenyra y Daemon desatan a los dragones en Poniente mientras el episodio de estreno generó dos tendencias virales simultáneas en X",
+          "url": "https://www.youtube.com/watch?v=0JlMjgqduVw",
+          "engagement_aprox": 20000000,
+          "cuentas_clave": ["@HouseofDragon", "@HBO"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Supergirl (DCU) — tráiler oficial: Milly Alcock y Jason Momoa inauguran el nuevo Universo DC el 26 de junio",
+          "actor_pelicula": "Supergirl (DCU)",
+          "motivo": "El primer gran estreno del DCM de James Gunn divide crítica (59% RT) pero arrastra conversación masiva online gracias al vaso viral de Cinépolis y los 4 postcréditos que apuntan al futuro del universo DC",
+          "url": "https://www.youtube.com/watch?v=njw7DaLAHUc",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@DCStudios", "@MillyAlcock"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Avengers: Doomsday — nuevo tráiler 'Wrath of Thunder': Chris Hemsworth y Robert Downey Jr. cierran 2026 en diciembre",
+          "actor_pelicula": "Avengers: Doomsday",
+          "motivo": "El nuevo tráiler supera los 9 M de vistas en YouTube en 24h, 87 M en Instagram y 42 M en X; el livestream sorpresa de Marvel con 27 actores confirmados generó 275 M de visualizaciones; estreno 18 de diciembre",
+          "url": "https://www.youtube.com/watch?v=KwKfZfaBkBs",
+          "engagement_aprox": 9000000,
+          "cuentas_clave": ["@MarvelStudios", "@Avengers"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Digger — teaser: Tom Cruise e Iñárritu en 35mm VistaVision estrenan comedia de catástrofes el 2 de octubre",
+          "actor_pelicula": "Digger",
+          "motivo": "Primera colaboración de Tom Cruise con el director de Birdman; filmada en 35mm VistaVision con Emmanuel Lubezki; la retrospectiva de 2 minutos de la carrera de Cruise que precede al teaser bate records de reproducciones en YouTube",
+          "url": "https://www.youtube.com/watch?v=PN1AXYMIPUg",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@TomCruise", "@warnerbros"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Primetime (A24) — tráiler: Robert Pattinson como Chris Hansen en el thriller sobre 'To Catch a Predator'",
+          "actor_pelicula": "Primetime (A24)",
+          "motivo": "La transformación vocal y física de Pattinson en el icónico presentador de Dateline NBC impresiona a la crítica y al público; Phoebe Bridgers debuta en el cine; estreno previsto para septiembre 2026",
+          "url": "https://www.youtube.com/watch?v=Yrfrf53ttYY",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@A24", "@RobertPattinson"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms (A24) — supera los 312 millones de dólares: la película más taquillera en la historia de la distribuidora",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "Kane Parsons (20 años) hace historia con la primera película de A24 en superar los 300 M$; el film continúa generando memes y contenido viral en TikTok y YouTube semanas después de su estreno del 29 de mayo",
           "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@A24", "@kanepixels"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
+          "titulo": "Disclosure Day — tráiler final: el nuevo Spielberg con Emily Blunt ya en cines desde el 12 de junio con críticas elogiosas",
+          "actor_pelicula": "Disclosure Day",
+          "motivo": "El thriller alienígena de Spielberg recibe elogios unánimes por la actuación de Emily Blunt ('mejor Spielberg en 20 años'); el boca a boca positivo en X y YouTube mantiene la conversación activa semanas después del estreno",
+          "url": "https://www.youtube.com/watch?v=CQhSDMYuL_U",
+          "engagement_aprox": 4000000,
+          "cuentas_clave": ["@UniversalPictures", "@EmilyBlunt"],
           "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
-          "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
+          "titulo": "Torrente Presidente — ya disponible en Netflix España (26 junio): el anuncio oficial dispara de nuevo las menciones en redes",
           "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
+          "motivo": "Netflix confirma el estreno ayer mismo; la comedia de Santiago Segura (30 M€ en taquilla, 4.º mayor éxito del cine español) vuelve al trending en España con un nuevo pico de menciones en X, TikTok e Instagram",
           "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
           "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
           "fuente": "YouTube"
         }
       ]
@@ -110,15 +197,18 @@
     "people": [
       "Tom Holland",
       "Zendaya",
+      "Milly Alcock",
+      "Jason Momoa",
+      "David Corenswet",
+      "Tom Cruise",
+      "Alejandro G. Iñárritu",
+      "Robert Pattinson",
+      "Emily Blunt",
       "Kane Parsons",
-      "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
+      "Santiago Segura",
       "Cristian Mungiu",
-      "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Sebastian Stan"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026"]
   }
 }
