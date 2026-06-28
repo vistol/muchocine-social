@@ -5,7 +5,7 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — primer tráiler en la historia en superar 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
           "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
@@ -14,93 +14,84 @@
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
+          "titulo": "Spider-Man: Brand New Day Tráiler 2 — 590,8 millones de vistas en una semana, el segundo mayor lanzamiento de tráiler de la historia",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "Según WaveMetrix, el segundo tráiler es el No. 2 de todos los tiempos con 590,8M de vistas en 7 días; la campaña de marketing bate récords semana tras semana",
+          "url": "https://www.youtube.com/watch?v=7e9EH9gdgy0",
+          "engagement_aprox": 590000000,
+          "cuentas_clave": ["@TomHolland1996", "@Zendaya"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Toy Story 5 — apertura global récord de Pixar ($312M); Taylor Swift toca el piano por sorpresa en la premiere de Los Ángeles",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "La mayor apertura de la historia de Pixar ($160M doméstico, $312M mundial) con el shock viral de Taylor Swift interpretando 'I Knew It, I Knew You' en el estreno del Dolby Theatre el 9 de junio",
+          "url": "https://www.youtube.com/watch?v=pGJgpmGxn40",
+          "engagement_aprox": 70000000,
+          "cuentas_clave": ["@Pixar", "@TaylorSwift13"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Apex (Netflix) — la escena del baile de Taron Egerton con Chemical Brothers 'Go' inunda TikTok; #1 Netflix durante dos semanas con 40M views/semana",
+          "actor_pelicula": "Apex",
+          "motivo": "Taron Egerton danza creepily al ritmo de 'Go' mientras deja escapar a Charlize Theron: el clip viral catapulta la canción al Top 10 UK por primera vez en 22 años y dispara el stream en TikTok e Instagram",
+          "url": "https://www.youtube.com/watch?v=kgv8jf_8dm0",
+          "engagement_aprox": 40000000,
+          "cuentas_clave": ["@Netflix", "@TaronEgerton"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms (A24) — Kane Parsons (20 años) se convierte en el director más joven en lograr el #1 en taquilla de EE.UU. con $312M mundial, récord histórico de A24",
+          "actor_pelicula": "Backrooms",
+          "motivo": "El creepypasta de YouTube adaptado por su propio creador bate todos los récords de A24 y consolida el género internet-native cinema; relato social masivo en TikTok, X e Instagram",
+          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
           "engagement_aprox": 30000000,
           "cuentas_clave": ["@A24", "@kanepixels"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Masters of the Universe — tráiler final con 37M vistas en YouTube y debate viral: Jared Leto silenciado por Amazon mientras la película debuta con solo $54M de $200M de presupuesto",
+          "actor_pelicula": "Masters of the Universe",
+          "motivo": "Amazon MGM impone un gag order a Jared Leto, que no acude al estreno ni hace promo; el film abre con $54M contra $200M de presupuesto y el debate sobre quién es el culpable del flop explota en X y Reddit",
+          "url": "https://www.youtube.com/watch?v=abKyfYqAZYs",
+          "engagement_aprox": 20000000,
+          "cuentas_clave": ["@amazonmgm", "@NicholasGalitzine"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Scary Movie 6 — Marlon Wayans publica en Instagram el tráiler que hace a Paramount adelantar el estreno una semana; debut de $55M, el más alto de la saga",
+          "actor_pelicula": "Scary Movie 6",
+          "motivo": "El teaser en Instagram de Marlon Wayans genera tal furor que el estudio adelanta el estreno al 5 de junio; debut de $55M, el mayor en los 24 años de la franquicia con Wayans + Anna Faris + Regina Hall de vuelta",
+          "url": "https://www.instagram.com/p/DVagBJVmtz1/",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@marlonwayans", "@shawnwayans"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "Jared Leto como Skeletor — el primer vistazo viral en TikTok de Rotten Tomatoes que dividió al fandom de He-Man en dos bandos irreconciliables",
+          "actor_pelicula": "Masters of the Universe",
+          "motivo": "El video de Rotten Tomatoes con el primer look a Leto como Skeletor desata una guerra en redes: fans rendidos ante su actuación vs. detractores que lo señalan como lastre de taquilla",
+          "url": "https://www.tiktok.com/@rottentomatoes/video/7647216476377615630",
+          "engagement_aprox": 7000000,
+          "cuentas_clave": ["@rottentomatoes", "@JaredLeto"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "estrenos",
-      "label": "Estrenos y tráilers",
-      "posts": [
-        {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
-          "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
+          "titulo": "Scary Movie 6 — tráiler oficial en YouTube: Wayans Brothers, Anna Faris y Regina Hall reunidos por primera vez en 17 años",
+          "actor_pelicula": "Scary Movie 6",
+          "motivo": "El tráiler oficial de Paramount confirma la reunión del elenco original 17 años después de Scary Movie 2 y parodia M3GAN, The Substance, Longlegs y Sinners; la nostalgia de los millennials explota en redes",
+          "url": "https://www.youtube.com/watch?v=0fZ58S-7QP0",
+          "engagement_aprox": 6000000,
+          "cuentas_clave": ["@paramountpictures", "@AnnaFaris"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
+          "titulo": "Backrooms (A24) — tráiler final: el film que convirtió el creepypasta más famoso de internet en el mayor estreno de la historia de A24",
           "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
-          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
+          "motivo": "El tráiler definitivo del thriller de ciencia-ficción de Kane Parsons con Chiwetel Ejiofor y Renate Reinsve cierra la campaña que llevó el film al #1 de taquilla de EE.UU. y batió todos los récords de A24",
+          "url": "https://www.youtube.com/watch?v=SiXvLh2FMO8",
+          "engagement_aprox": 5000000,
           "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
-          "fuente": "YouTube"
-        },
-        {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
-          "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
-          "fuente": "X"
-        },
-        {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
           "fuente": "YouTube"
         }
       ]
@@ -110,15 +101,20 @@
     "people": [
       "Tom Holland",
       "Zendaya",
+      "Taylor Swift",
+      "Taron Egerton",
+      "Charlize Theron",
       "Kane Parsons",
-      "Chiwetel Ejiofor",
+      "Nicholas Galitzine",
+      "Jared Leto",
+      "Marlon Wayans",
+      "Shawn Wayans",
+      "Anna Faris",
       "Renate Reinsve",
-      "Mark Fischbach",
+      "Chiwetel Ejiofor",
       "Cristian Mungiu",
-      "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Sebastian Stan"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026"]
   }
 }
