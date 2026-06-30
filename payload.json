@@ -5,31 +5,94 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day Tráiler 2 — segundo récord histórico: 590,8 millones de vistas en una semana",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
+          "motivo": "El segundo tráiler, lanzado el 17 de junio junto a la apertura de venta de entradas, se convierte en el segundo mayor lanzamiento de tráiler de toda la historia con 590,8M de vistas en su primera semana; el primero (1B de vistas) sigue siendo el récord absoluto",
+          "url": "https://www.youtube.com/watch?v=7e9EH9gdgy0",
+          "engagement_aprox": 590800000,
+          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@SonyPictures"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
+          "titulo": "Toy Story 5 bate el récord de apertura de Pixar y domina el box office frente a Supergirl: $585M mundiales",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "Pixar logra su mejor apertura de la historia con $310,2M el primer fin de semana y $585M en total; el meme 'Woody calvo' del tráiler sigue viral en redes mientras el film aguanta en el número 1 aplastando a Supergirl",
+          "url": "https://www.youtube.com/watch?v=pGJgpmGxn40",
           "engagement_aprox": 30000000,
+          "cuentas_clave": ["@Pixar", "@DisneyStudios"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Obsession arrasa en TikTok con más de 652.000 posts virales y ya supera los $371 millones de taquilla",
+          "actor_pelicula": "Obsession",
+          "motivo": "Con solo $750K de presupuesto y $371M recaudados, el terror de Curry Barker para Focus Features se convierte en la película de horror más rentable del año gracias al fenómeno TikTok: skits virales de Inde Navarrette llenan el hashtag #ObsessionMovie",
+          "url": "https://www.tiktok.com/tag/obsessionmovie",
+          "engagement_aprox": 30000000,
+          "cuentas_clave": ["@FocusFeatures", "@indenavarrete"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok replicando el fenómeno de The Minecraft Movie",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones de todo el mundo replicando el viral de The Minecraft Movie; el film debut de Kane Parsons (20 años) supera ya $250M en taquilla y el meme 'I am a f***ing architect!' se extiende por TikTok",
+          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
+          "engagement_aprox": 20000000,
           "cuentas_clave": ["@A24", "@kanepixels"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
+          "titulo": "Supergirl fracasa en taquilla: el meme del 'The Middle' de Jimmy Eat World inunda X y TikTok",
+          "actor_pelicula": "Supergirl",
+          "motivo": "El segundo film del nuevo DCU abre con solo $63M (necesita $200M para no perder dinero); el clímax musical con 'The Middle' de Jimmy Eat World se convierte en el meme del verano en X y TikTok, y Variety publica que tiene 'el peor guion de una película de superhéroes que recuerdo'",
+          "url": "https://www.youtube.com/watch?v=s1-pfiVMKAs",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@DCStudios", "@MillyAlcock", "@JamesGunn"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "House of the Dragon T3: el beso madre-hijo de la premiere desata una ola de boicots masivos en X",
+          "actor_pelicula": "House of the Dragon",
+          "motivo": "El estreno de la Temporada 3 (21 junio, HBO) incluye un beso entre Alicent (Olivia Cooke) y Aemond (Ewan Mitchell) que no existe en la fuente original y que desencadena amenazas de boicot viral en X; los propios actores califican la escena de 'nauseabunda'",
+          "url": "https://www.youtube.com/watch?v=VMPbw40vhog",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@HBO", "@HouseofDragon"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "El tráiler de 'The Odyssey' de Nolan se vuelve viral por el 'daddy' de Pattinson: el más odiado de su carrera",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El tráiler más odiado de la carrera de Nolan: la frase 'You're pining for a daddy you didn't even know' en boca de Robert Pattinson como Antínoo, junto a los acentos americanos en la Grecia Antigua, desata una oleada de memes y debates en X sobre modernidad vs clasicismo",
+          "url": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+          "engagement_aprox": 7000000,
+          "cuentas_clave": ["@UniversalPictures", "@NolanFansPage"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Fjord y NEON logran 7 Palmas de Oro consecutivas en Cannes: Letterboxd anuncia el hito histórico en X",
+          "actor_pelicula": "Fjord / NEON",
+          "motivo": "Cristian Mungiu logra su segunda Palme d'Or con 'Fjord' (Sebastian Stan, Renate Reinsve) y NEON encadena 7 victorias consecutivas desde Parásitos (2019); el anuncio de Letterboxd en X sacude a la comunidad cinéfila con decenas de miles de reacciones",
+          "url": "https://x.com/letterboxd/status/2058272365474185316",
+          "engagement_aprox": 200000,
+          "cuentas_clave": ["@letterboxd", "@neonrated", "@festival_cannes"],
           "fuente": "X"
+        },
+        {
+          "titulo": "Sinners: la escena más viral de Michael B. Jordan supera los 4 millones de reproducciones en Instagram",
+          "actor_pelicula": "Sinners",
+          "motivo": "Ganadora de 4 Oscar 2026 (Mejor Actor para Michael B. Jordan, Mejor Guion para Ryan Coogler), la película de vampiros arrasa en streaming en Max y Prime Video; su escena más impactante acumula más de 4M de reproducciones en Instagram",
+          "url": "https://www.instagram.com/reel/DI67Bq6z8iE/",
+          "engagement_aprox": 4000000,
+          "cuentas_clave": ["@michaelbjordan", "@ryancoogler"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "Scary Movie 6: el primer tráiler en Instagram fue tan viral que Paramount adelantó el estreno una semana entera",
+          "actor_pelicula": "Scary Movie 6",
+          "motivo": "El primer tráiler de la saga, publicado por Marlon Wayans en Instagram, generó tal impacto viral que Paramount adelantó el estreno del 12 al 5 de junio; parodia Obsession, Sinners, The Substance, M3GAN y la escena de Sinners con Michael B. Jordan ya es uno de los mejores gags de la película",
+          "url": "https://www.instagram.com/p/DVYwDxLj89o/",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@marlonwayans", "@ParamountPictures"],
+          "fuente": "Instagram"
         }
       ]
     },
@@ -38,69 +101,93 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "Spider-Man: Brand New Day — tráiler 1 histórico: el primer tráiler cinematográfico en superar los 1.000 millones de vistas",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
+          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo. El tráiler rompió todos los récords: 718,6M de vistas en 24h y 1.000M en solo cuatro días. Estreno el 31 de julio",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
           "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
+          "cuentas_clave": ["@SpiderManMovie", "@Marvel", "@TomHolland1996"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
+          "titulo": "Masters of the Universe — tráiler oficial: 32 millones de vistas en una semana, eclipsa a Supergirl en YouTube",
+          "actor_pelicula": "Masters of the Universe",
+          "motivo": "Nicholas Galitzine como He-Man y Jared Leto como Skeletor en el live-action de Mattel dirigido por Travis Knight; el tráiler arrasa con 32M de vistas en su primera semana en YouTube, más que cualquier otro tráiler del verano excepto Spider-Man. En cines desde el 5 de junio",
+          "url": "https://www.youtube.com/watch?v=X21JsHLHnY8",
+          "engagement_aprox": 32000000,
+          "cuentas_clave": ["@SonyPictures", "@NicholasGalitzine"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla de la mano de Kane Parsons",
           "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
+          "motivo": "A24 adapta el creepypasta más famoso de YouTube: Kane Parsons (20 años, el más joven en la historia de A24) dirige a Chiwetel Ejiofor y Renate Reinsve en una obra que ya supera $250M en taquilla desde su estreno el 29 de mayo",
           "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
           "engagement_aprox": 25000000,
           "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
+          "titulo": "The Odyssey — tráiler oficial IMAX de Christopher Nolan: Matt Damon, Tom Holland, Zendaya y Anne Hathaway en la Antigua Grecia",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "Nolan adapta la Odisea de Homero con un reparto histórico (Matt Damon, Tom Holland, Zendaya, Anne Hathaway, Robert Pattinson, Lupita Nyong'o, Charlize Theron) en una épica filmada enteramente en IMAX. Estreno el 17 de julio de 2026",
+          "url": "https://www.youtube.com/watch?v=iklicVKcoI8",
+          "engagement_aprox": 29000000,
+          "cuentas_clave": ["@UniversalPictures"],
           "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
-          "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
+          "titulo": "Toy Story 5 — tráiler final oficial Pixar: Jessie, Woody y Buzz contra Lilypad, la tablet que roba a Bonnie",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "El tráiler final de Toy Story 5 adelanta la nueva amenaza: una tablet llamada Lilypad se convierte en el juguete favorito de Bonnie; el film abrió el 19 de junio batiendo el récord histórico de apertura de Pixar con $310M mundiales",
+          "url": "https://www.youtube.com/watch?v=pGJgpmGxn40",
+          "engagement_aprox": 20000000,
+          "cuentas_clave": ["@Pixar", "@DisneyStudios"],
+          "fuente": "YouTube"
+        },
         {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "titulo": "Obsession — tráiler oficial Focus Features: el horror de $750K que ha recaudado $371 millones",
+          "actor_pelicula": "Obsession",
+          "motivo": "Curry Barker debuta con este terror sobrenatural para Focus Features: un deseo concedido convierte el amor en pesadilla. Adquirida en el TIFF por $14-15M (récord para el género de terror), ya es la película de miedo más rentable del año con 94% en Rotten Tomatoes",
+          "url": "https://www.youtube.com/watch?v=TTWcQ6yHbzs",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@FocusFeatures", "@BlumHouse"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Supergirl — tráiler final DC: Milly Alcock debuta como Kara Zor-El con Jason Momoa como Lobo",
+          "actor_pelicula": "Supergirl",
+          "motivo": "El segundo film del nuevo DCU de James Gunn estrena el 26 de junio; Milly Alcock (conocida por House of the Dragon) es Kara y Jason Momoa aparece sorprendentemente como Lobo. Pese al tráiler esperanzador, el film abrió con solo $63M",
+          "url": "https://www.youtube.com/watch?v=s1-pfiVMKAs",
+          "engagement_aprox": 12000000,
+          "cuentas_clave": ["@DCStudios", "@MillyAlcock", "@JasonMomoa"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Scary Movie 6 — tráiler oficial Paramount: Marlon Wayans, Anna Faris y Shawn Wayans regresan 13 años después",
+          "actor_pelicula": "Scary Movie 6",
+          "motivo": "Paramount reúne al cast original para parodiar Obsession, Sinners, The Substance, M3GAN y Halloween en clave de comedia; el tráiler fue tan viral que el estreno se adelantó del 12 al 5 de junio de 2026",
+          "url": "https://www.youtube.com/watch?v=0fZ58S-7QP0",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@ParamountPictures", "@marlonwayans"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Avatar: La Leyenda de Aang T2 — tráiler oficial Netflix: llega Toph y el Reino Tierra el 25 de junio",
+          "actor_pelicula": "Avatar: The Last Airbender (Netflix)",
+          "motivo": "Netflix estrena la segunda temporada de la serie de acción real el 25 de junio con la introducción de Toph Beifong y el viaje del Equipo Avatar a Ba Sing Se; el tráiler desvela la guerra escalada contra la Nación del Fuego",
+          "url": "https://www.youtube.com/watch?v=M_Las484swM",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@NetflixES", "@NetflixLatino"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Enola Holmes 3 — tráiler oficial Netflix: Millie Bobby Brown y Henry Cavill de vuelta el 1 de julio en Malta",
+          "actor_pelicula": "Enola Holmes 3",
+          "motivo": "Millie Bobby Brown y Henry Cavill regresan para la tercera aventura de la detective Holmes, esta vez en Malta para rescatar a un Sherlock desaparecido; estreno en Netflix el 1 de julio de 2026",
+          "url": "https://www.youtube.com/watch?v=n_pEJjq-9xQ",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@NetflixES", "@MillieBobbyBrown"],
           "fuente": "YouTube"
         }
       ]
@@ -110,14 +197,24 @@
     "people": [
       "Tom Holland",
       "Zendaya",
+      "Matt Damon",
+      "Anne Hathaway",
+      "Robert Pattinson",
+      "Nicholas Galitzine",
+      "Milly Alcock",
+      "Millie Bobby Brown",
+      "Henry Cavill",
+      "Michael B. Jordan",
+      "Ryan Coogler",
       "Kane Parsons",
       "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
       "Cristian Mungiu",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Renate Reinsve",
+      "Inde Navarrette",
+      "Marlon Wayans",
+      "Jared Leto",
+      "Mark Ruffalo"
     ],
     "festivals": ["Cannes 2026", "Premios Oscar 2026"]
   }
