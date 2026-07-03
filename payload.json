@@ -5,31 +5,94 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — el primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
+          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto, más del doble que Deadpool & Wolverine) y ya supera los 1.000 millones; ningún tráiler cinematográfico lo había logrado antes",
+          "url": "https://www.youtube.com/watch?v=8TZMtslA3UY",
           "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
+          "cuentas_clave": ["@SonyPictures", "@MarvelStudios", "@TomHolland1996"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
-          "engagement_aprox": 30000000,
-          "cuentas_clave": ["@A24", "@kanepixels"],
+          "titulo": "Spider-Man: Brand New Day — el segundo tráiler se convierte en el segundo vídeo más visto de la historia de YouTube",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "590,8 millones de vistas en su primera semana: solo el primer tráiler de la misma película lo supera; Zendaya y Tom Holland disparan la expectativa antes del estreno del 31 de julio",
+          "url": "https://www.youtube.com/watch?v=tLeBDumanoc",
+          "engagement_aprox": 590800000,
+          "cuentas_clave": ["@SonyPictures", "@TomHolland1996", "@Zendaya"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Ariana Grande sube el teaser musical de Wicked: For Good y desata millones de reacciones en Instagram",
+          "actor_pelicula": "Wicked: For Good",
+          "motivo": "La cuenta de Grande (350M+ seguidores) publicó un adelanto de la banda sonora de la segunda parte que estrena en noviembre, disparando teorías sobre nuevas canciones originales y el destino de Glinda",
+          "url": "https://www.instagram.com/p/DO6RJqjkfNG/",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@arianagrande", "@WickedMovie"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "The Odyssey de Nolan — el tráiler más odiado de su carrera en YouTube: polémica por Lupita Nyong'o como Helena de Troya y Travis Scott como bardo homérico",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "29 millones de vistas con ratio 3:1 de dislikes sobre likes; Elon Musk se sumó a las críticas y Lupita respondió públicamente; Nolan defendió a Travis Scott comparando el rap con la poesía oral griega",
+          "url": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+          "engagement_aprox": 29000000,
+          "cuentas_clave": ["@UniversalPictures", "@LupitaNyongo"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Wicked: For Good arrasa en TikTok: el tráiler oficial de @deadline acumula 636.000 likes y desata teorías sobre el final de la historia",
+          "actor_pelicula": "Wicked: For Good",
+          "motivo": "El primer vistazo a Dorothy, la boda y el Camino Amarillo en la segunda parte genera el mayor debate del fandom de Wicked; la escena final es trending en comentarios de TikTok",
+          "url": "https://www.tiktok.com/@deadline/video/7512267037079620894",
+          "engagement_aprox": 636900,
+          "cuentas_clave": ["@deadline", "@arianagrande", "@CynthiaErivo"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
-          "fuente": "X"
+          "titulo": "Hugh Jackman casi confirma su regreso como Wolverine en Avengers: Secret Wars y los fans de Marvel enloquecen en Instagram",
+          "actor_pelicula": "Avengers: Secret Wars",
+          "motivo": "Jackman declaró que seguirá siendo Wolverine 'hasta los 90 años'; @updates4marvel publicó la noticia con imagen fan-made del traje dorado, detonando una oleada de teorías multiversales que se vuelven viral",
+          "url": "https://www.instagram.com/updates4marvel/p/C-lTpPIyhM5/",
+          "engagement_aprox": 500000,
+          "cuentas_clave": ["@updates4marvel", "@RealHughJackman"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "Fjord gana la Palme d'Or en Cannes 2026: el Festival anuncia el triunfo de Cristian Mungiu con Sebastian Stan y Renate Reinsve",
+          "actor_pelicula": "Fjord",
+          "motivo": "El drama rumano-noruego da a Mungiu su segunda Palma de Oro (la primera fue 4 Meses, 3 Semanas, 2 Días en 2007) en la 79ª edición; el post oficial del festival acumula cientos de miles de likes y polariza a la cinefilia mundial",
+          "url": "https://www.instagram.com/p/DYz7BO7JG4V/",
+          "engagement_aprox": 200000,
+          "cuentas_clave": ["@festivaldecannes", "@sebastianstan"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "Cinemark anuncia en Threads la fecha de Spider-Man: Brand New Day y los fans agotan entradas anticipadas",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "La cadena de cines Cinemark (millones de seguidores verificados) publicó la fecha de estreno del 31 de julio, desencadenando una avalancha de comentarios y compartidos sobre el regreso del Hombre Araña al MCU",
+          "url": "https://www.threads.net/@cinemark/post/DH42hU6Rh8u",
+          "engagement_aprox": 50000,
+          "cuentas_clave": ["@cinemark", "@SpiderManMovie"],
+          "fuente": "Threads"
+        },
+        {
+          "titulo": "@discussingfilm revela en Threads el logo oficial de Spider-Man: Brand New Day y dispara el debate sobre la referencia a los cómics de Straczynski",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "Una de las cuentas de primicias cinematográficas más influyentes publicó el primer logo oficial; los fans debaten la referencia al arco Brand New Day de los cómics y el olvido del mundo hacia Peter Parker",
+          "url": "https://www.threads.net/@discussingfilm/post/DH42kmSx9Xy",
+          "engagement_aprox": 40000,
+          "cuentas_clave": ["@discussingfilm", "@MarvelStudios"],
+          "fuente": "Threads"
+        },
+        {
+          "titulo": "El meme de Avengers: Doomsday arrasa en Threads: '_____ will return as _____ in Avengers: Doomsday' satiriza el frenesí de casting Marvel",
+          "actor_pelicula": "Avengers: Doomsday",
+          "motivo": "El formato viral que parodia los anuncios de reparto del MCU se extiende por Threads con decenas de miles de compartidos; al mismo tiempo circulan filtraciones de un minuto de metraje del choque Vengadores/X-Men contra Doctor Doom",
+          "url": "https://www.threads.net/@sureshtrumpet/post/DHrzSo0OWrc",
+          "engagement_aprox": 30000,
+          "cuentas_clave": ["@sureshtrumpet", "@MarvelStudios"],
+          "fuente": "Threads"
         }
       ]
     },
@@ -38,70 +101,94 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "The Odyssey de Nolan — final tráiler trending #1 en YouTube Movies a dos semanas del estreno del 17 de julio",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "Con 23 millones de vistas y los debates sobre Lupita Nyong'o y Travis Scott sin calmarse, el final tráiler reactivó la polémica y convirtió el estreno en el tema más discutido del verano cinéfilo",
+          "url": "https://www.youtube.com/watch?v=f_bKjZeJBBI",
+          "engagement_aprox": 23000000,
+          "cuentas_clave": ["@UniversalPictures", "@ChristopherNolan"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Spider-Man: Brand New Day — @culturecrave confirma en Threads el título oficial y el estreno mundial del 31 de julio",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
-          "fuente": "YouTube"
+          "motivo": "La cuenta especializada en cultura pop fue de las primeras en difundir la noticia del título definitivo, acumulando miles de reposts y comentarios sobre la referencia al arco de J. Michael Straczynski",
+          "url": "https://www.threads.net/@culturecrave/post/DH42rgSRI5n",
+          "engagement_aprox": 40000,
+          "cuentas_clave": ["@culturecrave", "@SpiderManMovie"],
+          "fuente": "Threads"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
-          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
-          "fuente": "YouTube"
+          "titulo": "Spider-Man: Brand New Day — @thelegacyofnerd anuncia en Threads el título con el logo definitivo: 'swings into theaters July 31, 2026'",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "Uno de los primeros posts en confirmar el título oficial con la imagen del logo; se convirtió en el post más compartido de la comunidad de fans de cómics en Threads en la semana del anuncio",
+          "url": "https://www.threads.net/@thelegacyofnerd/post/DH44TDhswVb",
+          "engagement_aprox": 35000,
+          "cuentas_clave": ["@thelegacyofnerd"],
+          "fuente": "Threads"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
-          "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
+          "titulo": "La comunidad Marvel en Threads debate el anuncio de Spider-Man: Brand New Day: Hulk Salvaje, telarañas orgánicas y el misterioso villano",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "@marvelworld.in abre el debate con decenas de miles de interacciones sobre los detalles del tráiler: la referencia a Tobey Maguire con las telarañas orgánicas y el regreso del Hulk Salvaje con Mark Ruffalo",
+          "url": "https://www.threads.net/@marvelworld.in/post/DH42ot0C1Sn",
+          "engagement_aprox": 30000,
+          "cuentas_clave": ["@marvelworld.in", "@TomHolland1996", "@MarkRuffalo"],
+          "fuente": "Threads"
+        },
         {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
+          "titulo": "Spider-Man: Brand New Day — video de reacción al tráiler arrasa en Facebook con miles de visualizaciones",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "Con el segundo tráiler acumulando 590M de vistas, los vídeos de reacción en Facebook explotaron; el de @deck.kingpin lidera en compartidos entre la comunidad hispanohablante de Marvel",
+          "url": "https://www.facebook.com/deck.kingpin/videos/spiderman-brand-new-day-trailer-reaction/3181481262062426/",
+          "engagement_aprox": 25000,
+          "cuentas_clave": ["@deck.kingpin"],
+          "fuente": "Facebook"
+        },
+        {
+          "titulo": "The Odyssey — cuenta atrás viral en TikTok al estreno del 17 de julio: millones de vistas en la trending page",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "TikTok coloca #TheOdyssey entre los tres trending topics de cine de la semana; compilaciones del polémico casting de Nolan con Matt Damon, Lupita Nyong'o y Travis Scott acumulan millones de reproducciones",
+          "url": "https://www.tiktok.com/en/trending/detail/nolan%E2%80%99s-the-odyssey-releases-july-17-2026",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@UniversalPictures", "@nolan_films"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "The Odyssey — el tráiler en Instagram divide a la cinefilia: fans del MCU vs defensores de Nolan en un debate que no para",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El post del tráiler en Instagram concentra decenas de miles de comentarios sobre si el casting de Lupita Nyong'o es un acierto artístico o una decisión política; Nolan defendió cada elección en Time Magazine",
+          "url": "https://www.instagram.com/p/DSi-f7jE7qU/",
+          "engagement_aprox": 15000,
+          "cuentas_clave": ["@UniversalPictures", "@LupitaNyongo"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "@cinefilo_de_alma desvela en Threads el reparto completo de The Odyssey de Nolan: Elliot Page y la polémica representación trans en la Antigua Grecia",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El post en español sobre los roles del reparto generó un debate encendido sobre representación, historicidad y si el casting de Elliot Page respeta o traiciona la épica homérica; miles de interacciones en la comunidad cinéfila hispanohablante",
+          "url": "https://www.threads.net/@cinefilo_de_alma/post/DHL07MSMYuA",
+          "engagement_aprox": 20000,
+          "cuentas_clave": ["@cinefilo_de_alma", "@elliotpage"],
+          "fuente": "Threads"
+        },
+        {
+          "titulo": "Fjord — @franceinfo celebra en TikTok la segunda Palma de Oro de Cristian Mungiu: el mayor premio del cine europeo vuelve a la periferia",
           "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
-          "fuente": "X"
+          "motivo": "El vídeo de France Info sobre la premiación en Cannes 2026 suma 14.400 likes; Mungiu se convierte en el décimo cineasta con dos Palmas de Oro y Fjord inicia su recorrido internacional por festivales",
+          "url": "https://www.tiktok.com/@franceinfo/video/7643175218441325846",
+          "engagement_aprox": 14400,
+          "cuentas_clave": ["@franceinfo", "@festivaldecannes"],
+          "fuente": "TikTok"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
-          "fuente": "YouTube"
+          "titulo": "Jurassic World Rebirth alcanza $886M mundiales en su primera semana: Scarlett Johansson lidera el gran éxito de taquilla del verano",
+          "actor_pelicula": "Jurassic World Rebirth",
+          "motivo": "El reinicio con Johansson, Jonathan Bailey y Mahershala Ali domina el trending de cine en TikTok con clips de efectos especiales y debate sobre si supera a la trilogía original; abre el fin de semana del 28 de junio con $210M globales",
+          "url": "https://www.tiktok.com/en/trending/detail/jurassic-world-rebirth-movie-release-july-2",
+          "engagement_aprox": 2000000,
+          "cuentas_clave": ["@jurassicworld", "@ScarlettJohansson"],
+          "fuente": "TikTok"
         }
       ]
     }
@@ -110,15 +197,19 @@
     "people": [
       "Tom Holland",
       "Zendaya",
-      "Kane Parsons",
-      "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
+      "Ariana Grande",
+      "Cynthia Erivo",
+      "Christopher Nolan",
+      "Lupita Nyong'o",
+      "Matt Damon",
       "Cristian Mungiu",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Renate Reinsve",
+      "Hugh Jackman",
+      "Kane Parsons",
+      "Scarlett Johansson",
+      "Mark Ruffalo"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026"]
   }
 }
