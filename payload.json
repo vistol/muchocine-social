@@ -5,30 +5,93 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — clip viral 'Peter 2 was cool': referencia a Tobey Maguire y telarañas orgánicas confirmadas",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
+          "motivo": "Sony lanzó un clip donde Tom Holland se dice a sí mismo 'Peter 2 tenía telarañas orgánicas y era genial', referencia directa a Tobey Maguire que desata nostalgia masiva en Instagram y TikTok; preventa más alta en 5 años",
+          "url": "https://x.com/SpiderManMovie/status/1906906013137080379",
           "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
+          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Tom Holland y Zendaya — foto IA de 'boda' supera los 11 millones de likes en Instagram en 5 días",
+          "actor_pelicula": "Tom Holland / Zendaya",
+          "motivo": "Un artista digital publicó una imagen hiperrealista de la pareja en una ceremonia en Francia; medios la cubrieron como noticia real antes de que el autor confirmara que era IA generativa",
+          "url": "https://www.instagram.com/juanregueira",
+          "engagement_aprox": 11000000,
+          "cuentas_clave": ["@juanregueira", "@tomholland2013", "@zendaya"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "The Odyssey (Nolan) — tráiler final con 500.000 dislikes y ratio negativo del 87%: el odio también es viral",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "Universal desactivó los comentarios en X tras la avalancha: personajes con diálogo moderno tipo 'I'm pining for a daddy', casting polémico y estética Gen Z en la Grecia antigua generan memes imparables",
+          "url": "https://www.youtube.com/watch?v=b7zJY_brUFM",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@UniversalPictures"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
-          "engagement_aprox": 30000000,
-          "cuentas_clave": ["@A24", "@kanepixels"],
+          "titulo": "Disney Hexed — tráiler con 732K likes en TikTok desata guerra sobre el 'encuadre vertical' en el cine",
+          "actor_pelicula": "Hexed",
+          "motivo": "Cinéfilos acusan a Disney de componer planos para el formato vertical de TikTok y sacrificar la cinematografía; los directores del film lo desmintieron públicamente ante la presión",
+          "url": "https://www.tiktok.com/@rottentomatoes/video/7544402494512794893",
+          "engagement_aprox": 732600,
+          "cuentas_clave": ["@rottentomatoes", "@disneyanimation"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
+          "titulo": "Minions & Monsters — apertura #1 en el Día de la Independencia con 161 millones de dólares globales",
+          "actor_pelicula": "Minions & Monsters",
+          "motivo": "La mayor apertura de Illumination en años: los Minions junto a monstruos clásicos de Hollywood superan el objetivo de 80M$ domésticos y arrasan en taquilla mundial",
+          "url": "https://x.com/mundiario/status/2073799565484908765",
+          "engagement_aprox": 500000,
+          "cuentas_clave": ["@mundiario", "@Illumination"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "The Odyssey (Nolan) — primeras reacciones en la premiere de Londres: 'impecable', 'perfecta', candidata al Oscar",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El 6 de julio desbordó X con citas de críticos: 'los escenarios más espectaculares de toda su carrera' y 'Matt Damon y Tom Holland en estado de gracia'; todos apuntan al Oscar",
+          "url": "https://x.com/SuperHeroHype/status/2072363213199400985",
+          "engagement_aprox": 300000,
+          "cuentas_clave": ["@SuperHeroHype", "@UniversalPictures"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Supergirl (DC) — 59% en Rotten Tomatoes: guerra en redes por la reseña 'sexista' de Variety y caída del 60% en taquilla",
+          "actor_pelicula": "Supergirl",
+          "motivo": "La crítica negativa de Owen Gleiberman en Variety desató acusaciones de misoginia en X; el propio Variety publicó una columna de respuesta mientras el film cae en picado en taquilla",
+          "url": "https://x.com/DiscussingFilm/status/2069817406441283928",
+          "engagement_aprox": 200000,
+          "cuentas_clave": ["@DiscussingFilm"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Fjord — Palme d'Or Cannes 2026: debate político en redes antes de que nadie haya visto la película",
+          "actor_pelicula": "Fjord",
+          "motivo": "El Irish Times describe 'invectivas con saliva' en redes: el film de Cristian Mungiu sobre una familia evangélica rumana vs. los servicios sociales noruegos divide a la cinefilia antes de su estreno",
+          "url": "https://x.com/letterboxd/status/2058272365474185316",
+          "engagement_aprox": 200000,
+          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Millie Bobby Brown — abandona el biopic olímpico 'PERFECT' de Gia Coppola por diferencias creativas",
+          "actor_pelicula": "PERFECT",
+          "motivo": "Iba a encarnar a la gimnasta Kerri Strug en los JJ.OO. del 96; su salida cancela el proyecto y reabre el debate sobre la dificultad de sacar adelante las biopics deportivas en Hollywood",
+          "url": "https://x.com/FilmUpdates/status/2042635041059090801",
+          "engagement_aprox": 150000,
+          "cuentas_clave": ["@FilmUpdates", "@MillieBobbyBrown"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Oscar 2027: Renate Reinsve por Fjord lidera ya las primeras predicciones de Mejor Actriz en X",
+          "actor_pelicula": "Fjord",
+          "motivo": "Los principales predictores publican sus primeras quinielas tras Cannes: Reinsve es la gran favorita, seguida de Sandra Hüller (Fatherland) y Mikey Madison (The Social Reckoning)",
+          "url": "https://x.com/AwardsWatchErik/status/2061487002483413417",
           "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
+          "cuentas_clave": ["@AwardsWatchErik", "@AwardsDaily"],
           "fuente": "X"
         }
       ]
@@ -38,70 +101,94 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
-          "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
+          "titulo": "The Odyssey (Nolan) — tráiler oficial con 121 millones de vistas en 24 horas: el estrno del 17 de julio más esperado del año",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "Matt Damon como Ulises, Tom Holland, Anne Hathaway, Robert Pattinson y Lupita Nyong'o en la épica griega de Nolan; fue el 8.º tráiler más visto de 2025 y sigue en tendencia",
+          "url": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+          "engagement_aprox": 121400000,
+          "cuentas_clave": ["@UniversalPictures"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
+          "titulo": "Moana (Live Action) — tráiler oficial Disney: Dwayne Johnson vuelve como Maui para el estreno del 10 de julio",
+          "actor_pelicula": "Moana",
+          "motivo": "Disney apuesta por el live action con Catherine Laga'aia y La-Manuel Miranda como productor; el debate 'original animado vs. remake' lleva semanas dominando los comentarios en YouTube",
+          "url": "https://www.youtube.com/watch?v=n7f6hlKsxxo",
+          "engagement_aprox": 25000000,
+          "cuentas_clave": ["@DisneyStudios", "@TheRock"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms — tráiler oficial A24: el creepypasta más famoso de YouTube llega al cine y ya recaudó 250 millones",
           "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
+          "motivo": "A24 adapta el fenómeno de internet con Kane Parsons (20 años, creador original del lore) y Chiwetel Ejiofor; el meme viral 'Backrooms Jockey' de las salas sigue sumando adeptos en TikTok",
           "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
           "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
+          "cuentas_clave": ["@A24", "@kanepixels"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
+          "titulo": "Minions & Monsters — tráiler oficial Illumination: comedia de monstruos que conquista el Día de la Independencia con $161M",
+          "actor_pelicula": "Minions & Monsters",
+          "motivo": "Illumination mezcla a los Minions con los monstruos clásicos del Hollywood de los años 20; abrió con 36,4M$ domésticos y una apertura de 5 días estimada en 80M$",
+          "url": "https://www.youtube.com/watch?v=EX8UukKBFn0",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@Illumination", "@UniversalPictures"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Spider-Man: Brand New Day — Sony confirma preventas históricas: el hype más alto de los últimos 5 años",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "Tom Holland y Zendaya regresan el 31 de julio en un MCU donde nadie recuerda a Peter Parker; la campaña 'Spidey Tracker' de Sony con Ned Leeds como CEO viral en TikTok",
+          "url": "https://x.com/SonyPictures/status/1906906251260260398",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@SonyPictures", "@SpiderManMovie"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Resident Evil (2026) — teaser de Zach Cregger (Barbarian): el director indie más sorprendente adapta el videojuego",
+          "actor_pelicula": "Resident Evil",
+          "motivo": "El creador de 'Barbarian' dirige el reboot del universo RE; la comunidad gamer y el fandom del horror mantienen el teaser como el clip más reaccionado del año en YouTube",
+          "url": "https://www.youtube.com/watch?v=EvZD2c2XCdQ",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@ResidentEvil"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Spider-Man: Brand New Day — tráiler en español de Sony Pictures España activa el hype para el 31 de julio",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "Sony lanza versión castellana del tráiler con Tom Holland y Zendaya; trending en YouTube España con millones de vistas adicionales y TV spots semanales en cuenta atrás",
+          "url": "https://www.youtube.com/watch?v=o8EccyRIwQQ",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@SonyPicturesEspana", "@TomHolland1996"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Michael — biopic de Michael Jackson: primeras reacciones 'genuinamente perturbador' con Jaafar Jackson como el Rey del Pop",
+          "actor_pelicula": "Michael",
+          "motivo": "El sobrino del artista interpreta al Rey del Pop en el biopic de Lionsgate; el teaser acumuló 116M vistas y las reacciones de pases de prensa reactivan el debate en YouTube sobre el legado de MJ",
+          "url": "https://www.youtube.com/watch?v=nUBRF59rgoQ",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@Lionsgate", "@michaeljackson"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Torrente Presidente — tráiler oficial: el fenómeno del cine español de 2026 con 30 millones de euros en taquilla",
           "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
+          "motivo": "Santiago Segura logra 4 millones de espectadores y el cuarto mayor éxito de la historia del cine español; Netflix España anuncia su estreno en streaming el 26 de junio",
           "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
           "engagement_aprox": 2000000,
           "cuentas_clave": ["@SantiagoSegura"],
           "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
-          "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
-          "fuente": "YouTube"
+          "titulo": "Hexed (Disney Animation) — tráiler TikTok oficial: debate sobre el futuro visual de Disney y el 'encuadre para móviles'",
+          "actor_pelicula": "Hexed",
+          "motivo": "Los directores del film desmintieron públicamente el uso de encuadre vertical; la controversia llevó el tráiler a 732K likes y 9.500 comentarios, convirtiendo a Hexed en el film más discutido de Disney este verano",
+          "url": "https://www.tiktok.com/@disneyanimation/video/7652023678405790990",
+          "engagement_aprox": 732600,
+          "cuentas_clave": ["@disneyanimation"],
+          "fuente": "TikTok"
         }
       ]
     }
@@ -110,15 +197,15 @@
     "people": [
       "Tom Holland",
       "Zendaya",
-      "Kane Parsons",
-      "Chiwetel Ejiofor",
+      "Christopher Nolan",
+      "Matt Damon",
+      "Millie Bobby Brown",
       "Renate Reinsve",
-      "Mark Fischbach",
       "Cristian Mungiu",
-      "Sebastian Stan",
-      "Michael B. Jordan",
+      "Dwayne Johnson",
+      "Jaafar Jackson",
       "Santiago Segura"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026", "Venecia 2026", "Oscar 2027"]
   }
 }
