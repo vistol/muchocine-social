@@ -5,31 +5,94 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en cruzar los 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
+          "motivo": "718,6 millones de vistas en las primeras 24 horas —récord absoluto— y ya supera los 1.000 millones: ningún tráiler cinematográfico lo había logrado antes, ni siquiera el de GTA VI",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
           "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
+          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
+          "titulo": "Elon Musk llama 'gusano' a Christopher Nolan en X: 'Profanó a Homero para ganar el Óscar' — 70 millones de vistas",
+          "actor_pelicula": "The Odyssey (La Odisea)",
+          "motivo": "El post de Musk atacando el casting de 'La Odisea' cosecha 379.000 likes y 70 millones de vistas; el debate sobre diversidad en Hollywood lleva días en tendencia mundial y la cuenta oficial del film bloqueó los comentarios en X",
+          "url": "https://x.com/elonmusk/status/2055338961841869105",
+          "engagement_aprox": 70000000,
+          "cuentas_clave": ["@elonmusk", "@UniversalPictures"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Spider-Man: Brand New Day — el segundo tráiler bate otro récord: 590,8 millones de vistas en una semana, el 2.º mayor lanzamiento de la historia",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "Solo superado por su propio primer tráiler —el único en la historia en llegar al billón—, el nuevo tráiler con el traje rediseñado y el Hulk de Ruffalo es el segundo mayor lanzamiento de todos los tiempos",
+          "url": "https://www.youtube.com/watch?v=3gAlCLVpePk",
+          "engagement_aprox": 590800000,
+          "cuentas_clave": ["@SpiderManMovie", "@Marvel", "@MarkRuffalo"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Toy Story 5 arrasa con $160M en apertura: los vídeos de niños cantando a Taylor Swift inundan TikTok",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "Segundo mayor debut animado de la historia; Taylor Swift compuso 'I Knew It, I Knew You' para el film y los clips de niños cantando en sala se viralizan masivamente en TikTok con cientos de millones de impresiones",
+          "url": "https://www.youtube.com/watch?v=jdp9abDgvCU",
+          "engagement_aprox": 160000000,
+          "cuentas_clave": ["@Pixar", "@DisneyStudios", "@TaylorSwift13"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Tráiler final de 'The Odyssey' de Nolan supera los 600.000 dislikes: la segunda peor ratio de la historia de Hollywood",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "Ratio del 90% de dislikes, solo superada por el live-action de Blancanieves de Disney 2025; la cuenta oficial bloquea respuestas en X ante el aluvión de críticas al casting de Lupita Nyong'o, Elliot Page y Travis Scott",
+          "url": "https://www.youtube.com/watch?v=KkniGqDlOXA",
+          "engagement_aprox": 679000,
+          "cuentas_clave": ["@TheOdysseyMovie", "@UniversalPictures"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Stay in Character': el meme de Backrooms que arrasa en TikTok e Instagram con millones de recreaciones",
           "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
-          "engagement_aprox": 30000000,
+          "motivo": "La escena de Clark forzando a la Dra. Kline a 'quedarse en el personaje' es el formato meme del verano: fancams, Gacha Life, fan art y ediciones de videojuegos invaden TikTok, Instagram, X y Reddit",
+          "url": "https://www.tiktok.com/@smokeyspizza/video/7646939750728797470",
+          "engagement_aprox": 15000000,
           "cuentas_clave": ["@A24", "@kanepixels"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
-          "fuente": "X"
+          "titulo": "Avengers: Doomsday — teaser 'Shield of the Fallen': Chris Evans regresa como Steve Rogers y las redes explotan",
+          "actor_pelicula": "Avengers: Doomsday",
+          "motivo": "El retorno de Steve Rogers a la saga del UCM genera millones de reacciones; el evento livestream de Marvel acumuló 275 millones de vistas y 3,1 millones de menciones en redes en pocas horas",
+          "url": "https://www.youtube.com/watch?v=NWRowa5BO8I",
+          "engagement_aprox": 50000000,
+          "cuentas_clave": ["@Avengers", "@MarvelStudios", "@ChrisEvans"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Supergirl: Woman of Tomorrow pierde $125M: la bomba de DC con memes virales del vaso-souvenir de Cinépolis",
+          "actor_pelicula": "Supergirl: Woman of Tomorrow",
+          "motivo": "Debut de solo $37M domésticos; el souvenir-vaso de Cinépolis ('¿quién lo aprobó?') inunda X, TikTok y Reddit; hasta David Corenswet confiesa en directo que 'no le gusta nada' el diseño del merchandising",
+          "url": "https://www.youtube.com/watch?v=JakT3h5SK5o",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@DCStudios", "@MillyAlcock"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Backrooms Jockey': el meme de sala resurge con el re-estreno del 3 de julio y supera 1 millón de likes en 24 horas",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' al entrar Clark a los Backrooms, calcando el meme de Minecraft Movie; la edición extendida 'Everything Must Go' (16 min extra, solo en cines) reaviva el fenómeno viral",
+          "url": "https://www.instagram.com/lachlanbuchn/",
+          "engagement_aprox": 1000000,
+          "cuentas_clave": ["@lachlanbuchn", "@A24"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "Torrente Presidente nº1 en Netflix España y la censura del emoji panda incendia X con memes y debate masivo",
+          "actor_pelicula": "Torrente Presidente",
+          "motivo": "Tras 30M€ en taquilla y 4M de espectadores, la película de Santiago Segura lidera Netflix España; la versión con emojis de panda 'censurando' la escena desnuda —aprobada por el propio Segura— genera debate viral en X",
+          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
+          "fuente": "YouTube"
         }
       ]
     },
@@ -38,69 +101,93 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "Spider-Man: Brand New Day — tráiler oficial HD: Tom Holland y Zendaya en el UCM donde nadie recuerda a Peter Parker",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
+          "motivo": "El tráiler revela que el olvido del hechizo de Doctor Strange define la nueva aventura; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo como Hulk; estreno en cines el 31 de julio de 2026",
+          "url": "https://www.youtube.com/watch?v=8TZMtslA3UY",
           "engagement_aprox": 1000000000,
           "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
-          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
+          "titulo": "The Odyssey (Nolan) — tráiler final 4K: la epopeya de Homero en IMAX llega a los cines el 17 de julio",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El tráiler final en 4K con Matt Damon como Odiseo y Tom Holland como Telémaco llegó el 1 de julio; primera obra épica en IMAX de Nolan desde Oppenheimer, con 150.000 entradas IMAX vendidas en 24 horas",
+          "url": "https://www.youtube.com/watch?v=vDjLbNS1b10",
+          "engagement_aprox": 121400000,
+          "cuentas_clave": ["@TheOdysseyMovie", "@UniversalPictures"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
+          "titulo": "Primetime (A24) — tráiler oficial: Robert Pattinson como Chris Hansen en el thriller sobre 'To Catch a Predator'",
+          "actor_pelicula": "Primetime",
+          "motivo": "A24 lanza el tráiler oficial de su segunda película del año con Pattinson encarnando a Hansen con perturbadora precisión; también protagonizan Merritt Wever y Phoebe Bridgers en su debut cinematográfico",
+          "url": "https://www.youtube.com/watch?v=fRdz8aAWPOY",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@A24", "@RobertPattinson"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Minions & Monsters — en cines desde el 1 de julio con el peor debut de la franquicia: $61M en 5 días",
+          "actor_pelicula": "Minions & Monsters",
+          "motivo": "Illumination y Universal estrenan la tercera entrega (Christoph Waltz, Jeff Bridges, Allison Janney) con el debut doméstico más bajo de la saga pese a $98M mundiales en la primera semana",
+          "url": "https://www.youtube.com/watch?v=ZSdOwt-G49w",
+          "engagement_aprox": 61000000,
+          "cuentas_clave": ["@Minions", "@UniversalPictures"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms: Everything Must Go — re-estreno el 3 de julio con 16 minutos de escena postcreditos inédita exclusiva en salas",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "Kane Parsons y A24 lanzan la edición extendida con nuevo metraje que no llegará a streaming ni DVD; la película ya supera $350M mundiales, récord absoluto de A24, y Parsons es el director más joven en llegar al nº1 en EE.UU.",
+          "url": "https://www.tiktok.com/@a24/video/7652011566786776351",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@A24", "@kanepixels"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Toy Story 5 — apertura histórica de $160M domésticos: récord de la franquicia Pixar y segundo mayor debut animado de la historia",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "Pixar y Disney superan el récord de Toy Story 4 ($120M en 2019); Taylor Swift compone el tema del film y su activación con 538M fans en redes impulsa el marketing viral hasta cifras inéditas para una animación",
+          "url": "https://www.youtube.com/watch?v=pGJgpmGxn40",
+          "engagement_aprox": 160000000,
+          "cuentas_clave": ["@Pixar", "@TaylorSwift13", "@DisneyStudios"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Avengers: Doomsday — teaser 'Heroes of the Storm': Chris Hemsworth y Chris Evans reunidos para diciembre de 2026",
+          "actor_pelicula": "Avengers: Doomsday",
+          "motivo": "Marvel confirma el regreso de Thor y Capitán América en la nueva gran saga; el film se estrena el 18 de diciembre y ya bate registros de preventa en IMAX con 150.000 entradas en 24 horas",
+          "url": "https://www.youtube.com/watch?v=b-F5esy8BwE",
+          "engagement_aprox": 275000000,
+          "cuentas_clave": ["@Avengers", "@MarvelStudios", "@ChrisHemsworth"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Supergirl: Woman of Tomorrow llega a digital el 28 de julio en Prime Video tras su bomba en taquilla",
+          "actor_pelicula": "Supergirl: Woman of Tomorrow",
+          "motivo": "Solo un mes tras el estreno catastrófico, DC y Warner aceleran el lanzamiento digital; el Hollywood Reporter desvela la guerra de dos versiones distintas entre James Gunn y el director Craig Gillespie",
+          "url": "https://www.youtube.com/watch?v=JakT3h5SK5o",
+          "engagement_aprox": 4000000,
+          "cuentas_clave": ["@DCStudios", "@MillyAlcock", "@PrimeVideo"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Torrente Presidente — anuncio Netflix España: disponible desde el 26 de junio, ya nº1 en la plataforma",
           "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
+          "motivo": "Netflix España anuncia en un tiempo récord el estreno en streaming del mayor fenómeno del cine español de 2026 (30M€, 4M espectadores); la película alcanza de inmediato el primer puesto del top de la plataforma",
+          "url": "https://www.youtube.com/watch?v=j7Dq-GJzt8w",
           "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
           "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
-          "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "titulo": "Spider-Man: Brand New Day — nuevo tráiler en 4K con el traje rediseñado: fans desgranan cada detalle en X y Reddit",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "El segundo tráiler revela el nuevo traje rojo y negro de Peter Parker y nuevas escenas junto a Hulk; cientos de hilos virales en X y Reddit analizan cada fotograma antes del esperadísimo estreno del 31 de julio",
+          "url": "https://www.youtube.com/watch?v=tLeBDumanoc",
+          "engagement_aprox": 590800000,
+          "cuentas_clave": ["@SpiderManMovie", "@Marvel", "@MarkRuffalo"],
           "fuente": "YouTube"
         }
       ]
@@ -110,15 +197,19 @@
     "people": [
       "Tom Holland",
       "Zendaya",
+      "Matt Damon",
+      "Anne Hathaway",
       "Kane Parsons",
       "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
-      "Cristian Mungiu",
-      "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Chris Evans",
+      "Milly Alcock",
+      "Santiago Segura",
+      "Robert Pattinson",
+      "Lupita Nyong'o",
+      "Taylor Swift",
+      "Christopher Nolan",
+      "Mark Ruffalo"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026", "Avengers Doomsday diciembre 2026", "The Odyssey estreno julio 2026"]
   }
 }
