@@ -5,30 +5,93 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day se convierte en el primer tráiler cinematográfico en superar los 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
+          "motivo": "Tom Holland regresa como Peter Parker en el tráiler más visto de la historia: 718,6 millones en las primeras 24 horas y más de 1.000 millones en total, un hito que ningún tráiler cinematográfico había alcanzado antes",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
           "engagement_aprox": 1000000000,
           "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
+          "titulo": "El segundo tráiler de Spider-Man: Brand New Day logra 590 millones de vistas en su primera semana — segundo más visto de la historia",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "El segundo tráiler más visto en la historia del cine: 590 millones de reproducciones en siete días, solo superado por el primer tráiler del mismo film; Tom Holland y Zendaya vuelven a desatar internet",
+          "url": "https://www.youtube.com/watch?v=7e9EH9gdgy0",
+          "engagement_aprox": 590000000,
+          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Taylor Swift sorprende en la premiere de Toy Story 5 con una actuación en vivo — 'I Knew It, I Knew You' debuta #1 en el Billboard Hot 100",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "Tras los créditos finales, la pantalla subió para revelar a Taylor Swift al piano interpretando en directo su canción original; escrita con Jack Antonoff, se convirtió en el primer número uno de Pixar en el Billboard Hot 100 y lideró simultáneamente en 12 países",
+          "url": "https://www.youtube.com/watch?v=hDU4GB1PTxc",
+          "engagement_aprox": 50000000,
+          "cuentas_clave": ["@TaylorSwift13", "@Pixar"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Dune: Parte Tres lanza su épico tráiler oficial: Timothée Chalamet como un Paul Atreides oscuro y devorado por el poder",
+          "actor_pelicula": "Dune: Parte Tres",
+          "motivo": "Publicado ayer (8 julio), el tráiler del cierre de la trilogía de Villeneuve muestra a Paul Atreides 17 años después de Dune 2, consumido por el trono galáctico; tendencia inmediata en X y YouTube con millones de reacciones en horas",
+          "url": "https://www.youtube.com/watch?v=qdfXYN5kMBY",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@DuneMovie", "@TimotheeChalamet"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "La Odisea de Nolan: el tráiler más odiado de su carrera genera guerra en X — 255.000 dislikes, Elon Musk amplifica la polémica por Travis Scott",
+          "actor_pelicula": "La Odisea (Christopher Nolan)",
+          "motivo": "El tráiler acumula 255.000 dislikes (récord en la carrera de Nolan) por Travis Scott como bardo y el reparto diverso; Elon Musk lo amplifica en X; pero el embargo levantado el 6 julio da vuelta a la narrativa con 'logro asombroso' y 'triunfo absoluto' unánimes",
+          "url": "https://www.youtube.com/watch?v=kx3pmGx24Tg",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@UniversalPictures", "@TravScott"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Kane Parsons (20 años) se convierte en el director más joven en liderar la taquilla mundial con 'Backrooms' y explota en TikTok",
           "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
-          "engagement_aprox": 30000000,
-          "cuentas_clave": ["@A24", "@kanepixels"],
+          "motivo": "De YouTuber a Hollywood: Kane Parsons dirige la película más taquillera de A24 ($333M mundial), triplica el récord de apertura de la distribuidora; TikTok colapsa con 'Who is Kane Parsons?' y el fenómeno define a la Generación Z en las salas",
+          "url": "https://www.tiktok.com/discover/who-is-kane-parsons-and-why-is-he-trending",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@kanepixels", "@A24"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
+          "titulo": "Marvel confirma panel en Hall H del Comic-Con el 25 de julio — el tráiler definitivo de Avengers: Doomsday casi asegurado",
+          "actor_pelicula": "Avengers: Doomsday",
+          "motivo": "Tras ausentarse en 2025, Marvel regresa al Hall H de San Diego con su apuesta más grande: Doctor Doom de Robert Downey Jr., Avengers originales, X-Men de Fox y Fantastic Four; los fans inundan Threads y X con la antesala del evento del año",
+          "url": "https://www.threads.com/@funkomagazinepop/post/DaUOWcbDObt/",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@MarvelStudios", "@Russo_Brothers"],
+          "fuente": "Threads"
+        },
+        {
+          "titulo": "Torrente Presidente llega a Netflix en tiempo récord: la película española del año (€30M y 4M espectadores) ya disponible en streaming",
+          "actor_pelicula": "Torrente Presidente",
+          "motivo": "Santiago Segura y Netflix cierran el acuerdo más veloz del cine español: la comedia política con 4º mayor recaudación histórica del cine nacional aterriza en streaming el 26 de junio, antes de lo esperado; el anuncio oficial de @NetflixES dispara las redes en España",
+          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Los Javis ganan Mejor Director en Cannes 2026 con 'La bola negra' — 20 minutos de ovación histórica, Penélope Cruz en el reparto",
+          "actor_pelicula": "La bola negra",
+          "motivo": "Javier Calvo y Javier Ambrossi son la primera pareja de directores en ganar Mejor Dirección en Cannes; 20 minutos de ovación en el Grand Théâtre Lumière, solo 2 minutos por debajo del récord histórico; Netflix compra los derechos para EE.UU. por $5M",
+          "url": "https://www.youtube.com/watch?v=kxfFKy-8VUs",
+          "engagement_aprox": 2000000,
+          "cuentas_clave": ["@losjavis", "@festival_cannes"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes con 'Fjord' — la racha más histórica de cualquier distribuidora cinematográfica",
+          "actor_pelicula": "Fjord / NEON",
+          "motivo": "De Parásitos (2019) a Fjord (2026), NEON cosecha su séptima Palme d'Or seguida: ninguna distribuidora lo había logrado jamás en la historia de Cannes; hilos virales en X e Instagram de la comunidad cinéfila celebran y analizan la racha",
+          "url": "https://x.com/neonrated",
+          "engagement_aprox": 500000,
+          "cuentas_clave": ["@neonrated", "@letterboxd"],
           "fuente": "X"
         }
       ]
@@ -38,70 +101,94 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "La Odisea de Christopher Nolan — nuevo tráiler oficial: estreno el 17 de julio en IMAX 70mm con primeras críticas unánimes como 'obra maestra'",
+          "actor_pelicula": "La Odisea (Christopher Nolan)",
+          "motivo": "Primer Nolan rodado íntegramente en IMAX 70mm, con Matt Damon (Odiseo), Tom Holland (Telémaco), Zendaya (Atenea), Charlize Theron y Robert Pattinson; la preventa de IMAX supera en ritmo a Oppenheimer y la crítica lo llama 'festín cinematográfico'",
+          "url": "https://www.youtube.com/watch?v=iuS9JkUjnQY",
+          "engagement_aprox": 13000000,
+          "cuentas_clave": ["@UniversalPictures", "@mattdamon"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Spider-Man: Brand New Day — tráiler 2 oficial en español: estreno en cines el 31 de julio con Sadie Sink y Jon Bernthal",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
+          "motivo": "El segundo tráiler confirma la nueva dirección de la saga: Peter Parker aislado y sin nadie que lo recuerde; Sadie Sink, Jon Bernthal y Mark Ruffalo se unen al UCM más íntimo hasta la fecha; estreno 31 julio",
+          "url": "https://www.youtube.com/watch?v=QAHhBWQ_iQw",
+          "engagement_aprox": 590000000,
+          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
-          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
+          "titulo": "Dune: Parte Tres — teaser tráiler oficial de Villeneuve: la trilogía épica concluye en diciembre de 2026",
+          "actor_pelicula": "Dune: Parte Tres",
+          "motivo": "El teaser desvela a Paul Atreides como un emperador consumido por el poder 17 años después de Dune 2; Zendaya, Robert Pattinson y Anya Taylor-Joy adquieren roles protagonistas; basada en Dune Messiah de Frank Herbert",
+          "url": "https://www.youtube.com/watch?v=Tkb_GGcJ8j8",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@DuneMovie", "@TimotheeChalamet"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
+          "titulo": "Avengers: Doomsday — primer tráiler 'A Hero's Last Stand': Robert Downey Jr. como Doctor Doom enfrenta al MCU completo",
+          "actor_pelicula": "Avengers: Doomsday",
+          "motivo": "Los Russo reúnen Avengers originales, X-Men de Fox y Fantastic Four contra un Doctor Doom de RDJ; estreno 18 diciembre; el tráiler completo casi confirmado en Hall H del SDCC el 25 julio",
+          "url": "https://www.youtube.com/watch?v=17TFvNINrSw",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@MarvelStudios", "@RobertDowneyJr"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Enola Holmes 3 — tráiler oficial Netflix: Millie Bobby Brown en Malta investigando la desaparición de Sherlock",
+          "actor_pelicula": "Enola Holmes 3",
+          "motivo": "La tercera entrega (estreno 1 julio) se convierte en #1 global en Netflix pese a críticas divididas (67% Rotten Tomatoes); polémica viral por errores de continuidad que Millie Bobby Brown responde personalmente en redes",
+          "url": "https://www.youtube.com/watch?v=n_pEJjq-9xQ",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@NetflixES", "@MillieBobbyBrown"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Silo Temporada 3 — tráiler oficial Apple TV+: Juliette Nichols regresa con amnesia el 3 de julio",
+          "actor_pelicula": "Silo (Temporada 3)",
+          "motivo": "La distopía post-apocalíptica más aclamada de Apple TV+ estrena su tercera temporada (3 julio) con Juliette Nichols sufriendo pérdida de memoria tras sobrevivir el 'limpiado'; doble línea temporal y nuevos episodios cada viernes hasta el 4 de septiembre",
+          "url": "https://www.youtube.com/watch?v=BLBvbMtjyAQ",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@AppleTVPlus", "@rebeccaferguson"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Minions & Monsters — tráiler oficial: los Minions desatan un monstruo en el Hollywood clásico, estreno 1 de julio",
+          "actor_pelicula": "Minions & Monsters",
+          "motivo": "Illumination lanza su gran cruce: los Minions en la Edad de Oro de Hollywood intentando rodar una película y liberando una criatura monstruosa; Christoph Waltz, Jeff Bridges y Allison Janney en el elenco vocal",
+          "url": "https://www.youtube.com/watch?v=3H7M0nD6Gpc",
+          "engagement_aprox": 4000000,
+          "cuentas_clave": ["@Illumination", "@UniversalPictures"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms: Everything Must Go Edition — versión extendida con 15 minutos inéditos de Kane Parsons regresa a cines el 4 de julio",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "Tras $333M de recaudación mundial, A24 relanza Backrooms con una edición extendida que incluye una escena exclusiva ambientada en 1990 y 15 minutos adicionales creados por Kane Parsons; el re-estreno agota entradas en miles de cines",
+          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-film-release-in-2026",
           "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
-          "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
+          "cuentas_clave": ["@A24", "@kanepixels"],
+          "fuente": "TikTok"
+        },
         {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
+          "titulo": "La bola negra (Los Javis) — estreno en cines España el 2 de octubre: Netflix compra los derechos mundiales por $5M",
+          "actor_pelicula": "La bola negra",
+          "motivo": "La película de Javier Calvo y Javier Ambrossi sobre Federico García Lorca (con Penélope Cruz, Glenn Close y Guitarricadelafuente) ganó Mejor Dirección en Cannes 2026; Netflix ya tiene los derechos para EE.UU. y el estreno español se fija el 2 de octubre",
+          "url": "https://www.youtube.com/watch?v=jgEf0vymwk8",
+          "engagement_aprox": 2000000,
+          "cuentas_clave": ["@losjavis", "@NetflixES"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Fjord — Palma de Oro Cannes 2026: Cristian Mungiu y Sebastian Stan en el drama nórdico del año",
           "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
+          "motivo": "El drama rumano-noruego sobre una familia de inmigrantes acusada de atrocidades en una aldea de Noruega gana la Palme d'Or en la 79ª edición de Cannes; Sebastian Stan y Renate Reinsve protagonizan la segunda Palma para el director de 4 meses, 3 semanas y 2 días",
+          "url": "https://x.com/letterboxd",
           "engagement_aprox": 200000,
           "cuentas_clave": ["@letterboxd", "@festival_cannes"],
           "fuente": "X"
-        },
-        {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
-          "fuente": "YouTube"
         }
       ]
     }
@@ -110,15 +197,25 @@
     "people": [
       "Tom Holland",
       "Zendaya",
+      "Taylor Swift",
+      "Timothée Chalamet",
+      "Robert Downey Jr.",
+      "Christopher Nolan",
+      "Denis Villeneuve",
+      "Matt Damon",
+      "Travis Scott",
       "Kane Parsons",
-      "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
+      "Javier Calvo",
+      "Javier Ambrossi",
       "Cristian Mungiu",
+      "Millie Bobby Brown",
+      "Robert Pattinson",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Penélope Cruz",
+      "Santiago Segura",
+      "Renate Reinsve",
+      "Rebecca Ferguson"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026", "SDCC Comic-Con 2026"]
   }
 }
