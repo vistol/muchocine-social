@@ -5,87 +5,93 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — primer tráiler cinematográfico en superar 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
+          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y 1.100 millones en total — ningún tráiler de película había cruzado este hito antes en toda la historia de YouTube",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
+          "engagement_aprox": 1100000000,
           "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
-          "engagement_aprox": 30000000,
-          "cuentas_clave": ["@A24", "@kanepixels"],
-          "fuente": "TikTok"
-        },
-        {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "estrenos",
-      "label": "Estrenos y tráilers",
-      "posts": [
-        {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "Spider-Man: Brand New Day — segundo tráiler: 590,8 millones de vistas en su primera semana, el 2º mayor de la historia",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
+          "motivo": "La segunda entrega de tráilers (Tom Holland, Zendaya, Mark Ruffalo) supera los 590,8 millones de vistas en 7 días, segundo mayor tráiler de la historia solo por detrás del propio primero",
+          "url": "https://www.youtube.com/watch?v=7e9EH9gdgy0",
+          "engagement_aprox": 590800000,
           "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
-          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
-          "fuente": "YouTube"
-        },
-        {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
-          "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
+          "titulo": "Elon Musk llama 'gusano' a Christopher Nolan en X por el reparto diverso de The Odyssey",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El post de Musk ('Chris Nolan desecrated Homer') acumula 70 millones de vistas y 379.000 likes; el historiador Tom Holland le replica y también se viraliza con 50.000 likes",
+          "url": "https://x.com/elonmusk/status/2055338961841869105",
+          "engagement_aprox": 70000000,
+          "cuentas_clave": ["@elonmusk", "@universalpictures"],
           "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
+          "titulo": "'Stay in Character': el meme de Backrooms (A24) revienta TikTok con millones de recreaciones",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "Chiwetel Ejiofor gritando '¡Stay in character!' en la película de Kane Parsons se convierte en el meme del verano con cientos de miles de versiones, fancams y edits en TikTok e Instagram",
+          "url": "https://www.tiktok.com/@a24/video/7639759698673093901",
+          "engagement_aprox": 30000000,
+          "cuentas_clave": ["@a24", "@kanepixels"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "The Odyssey (Nolan) — tráiler final supera 600.000 dislikes en YouTube: el 2º más rechazado de Hollywood",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El tráiler cuenta con ratio 9:1 dislikes/likes en YouTube, segundo solo tras Snow White; el debate sobre el reparto (Lupita Nyong'o como Helena, Elliot Page) incendia X, TikTok y Reddit antes del estreno del 17 de julio",
+          "url": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
+          "engagement_aprox": 25000000,
+          "cuentas_clave": ["@universalpictures", "@Lupita_Nyongo"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "House of the Dragon Temporada 3 debuta con 21,5 millones de espectadores — TikTok arde con las reacciones",
+          "actor_pelicula": "House of the Dragon",
+          "motivo": "El estreno el 21 de junio en HBO Max es el mayor debut de la temporada; los giros de guion de la Batalla del Golfo y el trabajo de Emma D'Arcy disparan los vídeos de reacción en TikTok durante días",
+          "url": "https://www.youtube.com/watch?v=e96HaqR0mjM",
+          "engagement_aprox": 21500000,
+          "cuentas_clave": ["@HBO", "@HouseofDragon"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Sebastian Stan y Renate Reinsve lloran en la ovación de 10 minutos de Fjord en Cannes — vídeo de Variety se hace viral",
+          "actor_pelicula": "Fjord",
+          "motivo": "El vídeo de Variety en TikTok con los actores emocionados ante la ovación sostenida del Festival de Cannes 2026 acumula millones de reproducciones y llega a todos los rincones de la comunidad cinéfila",
+          "url": "https://www.tiktok.com/@varietymagazine/video/7641324212392561934",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@varietymagazine", "@SebastianStan"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Torrente Presidente en Netflix: Santiago Segura confiesa que fue él quien puso el emoji de panda — las redes estallan",
+          "actor_pelicula": "Torrente Presidente",
+          "motivo": "El director reconoce que la autocensura del desnudo con un emoji de panda en Netflix fue su idea ('me pareció más gracioso'); los memes y el debate inundan Twitter y TikTok en España",
+          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: NEON encadena 7 victorias consecutivas, récord histórico",
+          "actor_pelicula": "Fjord",
+          "motivo": "Cristian Mungiu gana su segunda Palme d'Or con el drama rumano-noruego protagonizado por Sebastian Stan y Renate Reinsve; Letterboxd lo anuncia en X con enorme repercusión en la comunidad cinéfila",
+          "url": "https://x.com/letterboxd/status/2058272365474185316",
+          "engagement_aprox": 200000,
+          "cuentas_clave": ["@letterboxd", "@festival_cannes", "@neonrated"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "NEON: 7 Palmas de Oro consecutivas de Parásitos a Fjord — el hilo viral en X que tiene en jaque a la industria",
+          "actor_pelicula": "Fjord / NEON Films",
+          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON (2019-2026), una racha sin precedentes en la historia de Cannes que genera decenas de miles de interacciones en la comunidad cinéfila mundial",
           "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
+          "engagement_aprox": 80000,
+          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
           "fuente": "X"
         }
       ]
@@ -95,12 +101,93 @@
       "label": "Streaming",
       "posts": [
         {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "titulo": "Voicemails for Isabelle — la rom-com de Netflix arrasa con 61,8 millones de vistas en 3 semanas, mayor hit del género en 2026",
+          "actor_pelicula": "Voicemails for Isabelle",
+          "motivo": "La comedia romántica de Zoey Deutch y Nick Robinson logra 61,8 millones de vistas en sus primeras tres semanas, convirtiéndose en la rom-com más exitosa del año en la plataforma",
+          "url": "https://www.youtube.com/watch?v=9mi3YVYm3ZU",
+          "engagement_aprox": 61800000,
+          "cuentas_clave": ["@Netflix", "@ZoeyDeutch"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Enola Holmes 3 — Millie Bobby Brown arrasa en Netflix con 20,7 millones de vistas en 5 días",
+          "actor_pelicula": "Enola Holmes 3",
+          "motivo": "La tercera entrega debuta el 1 de julio con 20,7 millones de vistas en los primeros 5 días, siendo el título más visto de la plataforma en su semana de estreno",
+          "url": "https://www.youtube.com/watch?v=n_pEJjq-9xQ",
+          "engagement_aprox": 20700000,
+          "cuentas_clave": ["@Netflix", "@MillieBobbyBrown"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Project Hail Mary — Ryan Gosling llega a Prime Video el 3 de julio tras conquistar los cines",
+          "actor_pelicula": "Project Hail Mary",
+          "motivo": "La adaptación del bestseller de Andy Weir dirigida por Phil Lord y Christopher Miller aterriza en Amazon Prime Video; los clips virales de Gosling en Jeopardy y lanzando balones de fútbol alimentan el debate en redes",
+          "url": "https://www.youtube.com/watch?v=6DEvMClQV7w",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@PrimeVideo", "@RyanGosling"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "The Drama — Zendaya y Robert Pattinson (A24) llegan a HBO Max el 31 de julio tras $105M en taquilla",
+          "actor_pelicula": "The Drama",
+          "motivo": "La comedia dramática de Kristoffer Borgli que ya recaudó 105 millones de dólares debuta en HBO Max; Zendaya protagoniza así dos grandes lanzamientos de streaming en julio",
+          "url": "https://www.youtube.com/watch?v=6zmKcUa4Xxk",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@HBOMax", "@Zendaya", "@RobertPattinson"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "The Long Walk (Stephen King) — 88% en Rotten Tomatoes, llega a HBO Max el 10 de julio",
+          "actor_pelicula": "The Long Walk",
+          "motivo": "La adaptación del clásico distópico de Stephen King (1979), dirigida por Francis Lawrence, llega a HBO Max con 88% en Rotten Tomatoes, una de las mejores puntuaciones para una adaptación de King en décadas",
+          "url": "https://www.youtube.com/watch?v=wACWSVscjBg",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@HBOMax", "@StephenKing"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Heartstopper Forever — el final de Nick y Charlie llega a Netflix el 17 de julio con nueva canción de Olivia Rodrigo",
+          "actor_pelicula": "Heartstopper Forever",
+          "motivo": "La película que cierra la saga de Nick y Charlie incluye una canción original de Olivia Rodrigo y ofrece a los fans un tráiler descargable para editar en TikTok, disparando la anticipación en redes",
+          "url": "https://www.youtube.com/watch?v=locuQ-skySE",
+          "engagement_aprox": 7000000,
+          "cuentas_clave": ["@Netflix", "@OliviaRodrigo"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "The Hawk — el debut televisivo de Will Ferrell llega a Netflix el 16 de julio con 10 episodios de comedia sobre golf",
+          "actor_pelicula": "The Hawk",
+          "motivo": "Will Ferrell estrena su primera serie de televisión con una comedia creada por él mismo; el tráiler de Netflix genera expectación y memes por la premisa absurda del veterano golfista en horas bajas",
+          "url": "https://www.youtube.com/watch?v=sSRJ6PXHx88",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@Netflix", "@WillFerrell"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms ($367M en taquilla) debuta en digital el 14 de julio en Apple TV y Prime Video",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "El mayor éxito de taquilla de A24 llega al PVOD en Apple TV y Prime Video el 14 de julio; la comunidad de internet que hizo viral la película y el meme celebra poder verla en casa",
+          "url": "https://www.threads.net/@whentostream/post/DaInsZFlrVK",
+          "engagement_aprox": 4000000,
+          "cuentas_clave": ["@A24", "@kanepixels"],
+          "fuente": "Threads"
+        },
+        {
+          "titulo": "Ransom Canyon Temporada 2 — Netflix estrena el 23 de julio la esperada continuación del fenómeno del verano",
+          "actor_pelicula": "Ransom Canyon",
+          "motivo": "La segunda temporada de la serie de romance y vaqueros de Netflix llega con el regreso de Minka Kelly y Josh Duhamel, generando anticipación en redes con el tráiler oficial",
+          "url": "https://www.youtube.com/watch?v=SovK6dy3rCM",
+          "engagement_aprox": 2000000,
+          "cuentas_clave": ["@NetflixES", "@Netflix"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "The Devil's Mouth — Kathryn Newton y Lana Condor atrapadas con un tiburón en una cueva, en Prime Video desde el 29 de julio",
+          "actor_pelicula": "The Devil's Mouth",
+          "motivo": "El thriller de supervivencia de Jeff Wadlow ambientado en Tailandia llega a Prime Video el 29 de julio; el tráiler con el tiburón asesino en cuevas subterráneas genera reacciones virales de sorpresa",
+          "url": "https://www.youtube.com/watch?v=y2_6y_BdUOg",
+          "engagement_aprox": 1500000,
+          "cuentas_clave": ["@PrimeVideo", "@kathrynnewton", "@lanacondor"],
           "fuente": "YouTube"
         }
       ]
@@ -110,15 +197,20 @@
     "people": [
       "Tom Holland",
       "Zendaya",
-      "Kane Parsons",
-      "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
+      "Christopher Nolan",
       "Cristian Mungiu",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Renate Reinsve",
+      "Chiwetel Ejiofor",
+      "Kane Parsons",
+      "Santiago Segura",
+      "Ryan Gosling",
+      "Millie Bobby Brown",
+      "Robert Pattinson",
+      "Will Ferrell",
+      "Lupita Nyong'o",
+      "Mark Ruffalo"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026", "Premios Oscar 2027"]
   }
 }
