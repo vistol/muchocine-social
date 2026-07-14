@@ -5,103 +5,94 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — tráiler bate el récord mundial con 718 millones de views en 24 horas y supera los 1.000 millones en total",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
-          "fuente": "YouTube"
-        },
-        {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
-          "engagement_aprox": 30000000,
-          "cuentas_clave": ["@A24", "@kanepixels"],
-          "fuente": "TikTok"
-        },
-        {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "estrenos",
-      "label": "Estrenos y tráilers",
-      "posts": [
-        {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
-          "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
+          "motivo": "Ningún tráiler cinematográfico había alcanzado antes los 1.000 millones de views en YouTube; el regreso de Tom Holland y Zendaya al UCM desata una euforia sin precedentes en todas las redes",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
           "engagement_aprox": 1000000000,
           "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
-          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
+          "titulo": "Elon Musk llama «gusano» a Nolan en X por castear a Lupita Nyong'o como Helena de Troya en La Odisea: polémica mundial",
+          "actor_pelicula": "La Odisea (Christopher Nolan)",
+          "motivo": "Musk acumula millones de interacciones atacando el casting de la película más esperada de 2026; Universal bloquea los comentarios en sus perfiles ante la avalancha de críticas",
+          "url": "https://x.com/elonmusk/status/2055338961841869105",
+          "engagement_aprox": 50000000,
+          "cuentas_clave": ["@elonmusk", "@NolanFilms", "@LupitaNyongo"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "El tráiler de La Odisea de Nolan acumula 600.000 dislikes en YouTube: el 2.° más odiado de Hollywood y Universal cierra comentarios",
+          "actor_pelicula": "La Odisea (Christopher Nolan)",
+          "motivo": "9 de cada 10 votos en el tráiler oficial son negativos por el polémico reparto, batiendo casi el récord de Snow White; el meme «the face that emptied a thousand seats» arrasa en redes",
+          "url": "https://www.youtube.com/watch?v=Sk6LZrA2JSQ",
+          "engagement_aprox": 20000000,
+          "cuentas_clave": ["@UniversalPictures", "@Variety"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
-          "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
+          "titulo": "Backrooms (A24): el meme «I AM a fucking architect!» revienta TikTok mientras la película supera 250 millones de dólares en taquilla",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "La escena viral del protagonista que vuelve a la dimensión infernal para llevarse un taburete se ha convertido en la plantilla de meme más usada del mes en TikTok e Instagram",
+          "url": "https://www.tiktok.com/@a24/video/7639759698673093901",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@A24", "@kanepixels", "@ChiwetelEjiofor"],
+          "fuente": "TikTok"
+        },
         {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
+          "titulo": "La peluca de Dwayne Johnson en Moana (Disney) se convierte en meme global mientras el film estrena con el peor Rotten Tomatoes de la historia Disney (35%)",
+          "actor_pelicula": "Moana (Disney 2026)",
+          "motivo": "El actor admitió haber pasado 48 horas riendo con los memes de su melena y la película puede perder más de 100 millones de dólares en taquilla, superando el fracaso de Snow White",
+          "url": "https://www.tiktok.com/@disneystudios/video/7573740098102005006",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@DisneyStudios", "@TheRock"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Toy Story 5 supera 800 millones de dólares globales y se convierte en el mayor éxito de Pixar en años con la apertura animada más grande desde Los Increíbles 2",
+          "actor_pelicula": "Toy Story 5 (Pixar)",
+          "motivo": "Con 160 millones en su fin de semana de apertura y un 95% en Rotten Tomatoes de audiencia, el quinto capítulo de la saga se acerca rápidamente a los 1.000 millones siendo trending en todas las plataformas",
+          "url": "https://www.youtube.com/watch?v=pGJgpmGxn40",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@Pixar", "@DisneyStudios"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Netflix censura la escena de Torrente Presidente con un emoji de panda y Santiago Segura confiesa en X que fue decisión suya",
+          "actor_pelicula": "Torrente Presidente",
+          "motivo": "La polémica por la autocensura del miembro viril del personaje con un emoji de panda en la versión streaming desata miles de memes en X y convierte el film en trending en España",
+          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Avengers: Secret Wars — filtración masiva del argumento en Reddit divide a los fans: Battleworld medieval, Doom triunfa y Robert Downey Jr. regresa como variante de Stark",
+          "actor_pelicula": "Avengers: Secret Wars / Doomsday",
+          "motivo": "El usuario dborn1 de Reddit, con historial de filtraciones MCU confirmadas, publica el plot completo de Secret Wars y desata una guerra de reacciones a meses del estreno de Doomsday en diciembre",
+          "url": "https://www.youtube.com/watch?v=y6QrOkHAa4Y",
+          "engagement_aprox": 2000000,
+          "cuentas_clave": ["@MarvelStudios", "@RDJ"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Letterboxd anuncia en X el 7.° Palme d'Or consecutivo para NEON con ovación de 10 minutos",
+          "actor_pelicula": "Fjord (Cristian Mungiu)",
+          "motivo": "El segundo Palme d'Or de Cristian Mungiu con el film rumano-noruego protagonizado por Sebastian Stan y Renate Reinsve genera una explosión de debate en la comunidad cinéfila global",
           "url": "https://x.com/letterboxd/status/2058272365474185316",
           "engagement_aprox": 200000,
           "cuentas_clave": ["@letterboxd", "@festival_cannes"],
           "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
+          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica de Parásitos (2019) a Fjord (2026)",
+          "actor_pelicula": "NEON / Fjord",
+          "motivo": "Ninguna distribuidora había ganado nunca 7 Palme d'Or seguidas; el hilo con la cronología completa acumula decenas de miles de interacciones y posiciona a NEON como la productora más influyente del cine de autor",
           "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
+          "engagement_aprox": 80000,
+          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
           "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
-          "fuente": "YouTube"
         }
       ]
     }
@@ -110,15 +101,19 @@
     "people": [
       "Tom Holland",
       "Zendaya",
+      "Christopher Nolan",
+      "Elon Musk",
+      "Lupita Nyong'o",
       "Kane Parsons",
       "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
+      "Dwayne Johnson",
       "Cristian Mungiu",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Renate Reinsve",
+      "Santiago Segura",
+      "Robert Downey Jr.",
+      "Matt Damon"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026"]
   }
 }
