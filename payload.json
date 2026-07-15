@@ -5,27 +5,90 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — primer tráiler en superar 1.000 millones de vistas en YouTube: récord histórico absoluto",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
+          "motivo": "718,6 M de vistas en sus primeras 24 horas y 1.100 M acumulados: ningún tráiler cinematográfico lo había logrado. Las preventas ya son las mayores en 5 años y la apertura del 31 de julio se proyecta por encima de 180 M$",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
+          "engagement_aprox": 1100000000,
+          "cuentas_clave": ["@SpiderManMovie", "@Marvel", "@TomHolland1996"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
+          "titulo": "Spider-Man: Brand New Day — tráiler 2 se convierte en el #2 más visto de la historia con 590 M vistas y bate el récord de preventa en 5 años",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "590,8 M de vistas en su primera semana; revela al villano Escorpión (Michael Mando) y el regreso de Jon Bernthal como Punisher. Preventas superan a Star Wars: The Mandalorian & Grogu, Project Hail Mary y The Odyssey",
+          "url": "https://www.youtube.com/watch?v=7e9EH9gdgy0",
+          "engagement_aprox": 590800000,
+          "cuentas_clave": ["@SpiderManMovie", "@Zendaya", "@TomHolland1996"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms: el meme 'Stay in Character' de Chiwetel Ejiofor arrasa en TikTok con decenas de millones de recreaciones y formatos brainrot",
           "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
+          "motivo": "La escena en la que Clark grita '¡Stay in character!' a Mary se viralizó a nivel global en TikTok, Instagram y X desde junio 2026: recreaciones, image macros, reenactments y fandom-parodies se cuentan por millones",
+          "url": "https://www.tiktok.com/discover/backrooms-stay-in-character",
           "engagement_aprox": 30000000,
           "cuentas_clave": ["@A24", "@kanepixels"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
+          "titulo": "The Odyssey: la cuenta oficial en X bloquea comentarios mientras el tráiler final acumula 542.000 dislikes por el casting de Lupita Nyong'o como Helena de Troya",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "Elon Musk y Matt Walsh avivan el debate; Nolan responde que las críticas 'son irrelevantes antes de ver la película'; la premier de Londres recibe reacciones eufóricas: 'impresionante', 'candidato seguro al Oscar'. Estreno 17 de julio",
+          "url": "https://www.youtube.com/watch?v=vDjLbNS1b10",
+          "engagement_aprox": 20000000,
+          "cuentas_clave": ["@OdysseyMovie", "@LupitaNyongo", "@UniversalPictures"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "The Odyssey en IMAX 70mm: fans viajan cruzando el país y pagan hasta 400 $ en reventa por entradas agotadas un año antes del estreno",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "BFI IMAX vendió 28.000 entradas en 24 h batiendo su propio récord histórico; los webs de ticketing colapsaron; en TikTok e X miles de cinéfilos narran sus travesías para ver el film de Nolan el 17 de julio",
+          "url": "https://www.tiktok.com/discover/the-odyssey-2026-official-teaser",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@OdysseyMovie", "@AMCTheatres", "@IMAXMovies"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Project Hail Mary: #1 en Prime Video en 47 países nada más llegar a streaming el 3 de julio — el meme 'Literally me' de Ryan Gosling explota de nuevo en TikTok",
+          "actor_pelicula": "Project Hail Mary",
+          "motivo": "El blockbuster de $683 M en taquilla debuta en Prime Video y es de inmediato la película más vista del servicio a nivel mundial; Gosling protagoniza una ola de fan edits y memes en TikTok con 94 % en RT",
+          "url": "https://www.youtube.com/watch?v=M22UryCGX04",
+          "engagement_aprox": 12000000,
+          "cuentas_clave": ["@PrimeVideo", "@RyanGosling", "@ProjectHailMary"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms Jockey: espectadores gritan '¡BACKROOMS JOCKEY!' en las salas replicando el fenómeno 'Chicken Jockey' de Minecraft Movie",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "El vídeo del instagrammer @lachlanbuchn gritando en el cine superó 1 M de likes en 24 horas y generó una avalancha de imitaciones en TikTok e Instagram; nuevo punto de encuentro generacional para la audiencia Gen Z",
+          "url": "https://www.tiktok.com/discover/backrooms-movie-chicken-jockey",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@A24", "@kanepixels"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Torrente Presidente en Netflix: el emoji de panda sobre la desnudez de Santiago Segura genera una marea de memes en España",
+          "actor_pelicula": "Torrente Presidente",
+          "motivo": "Netflix tapó la escena de desnudez frontal de Torrente con un emoji de panda; el debate incendió X e Instagram; Segura aclaró que fue decisión propia como 'guiño humorístico'. Número 1 en Netflix España tras 30 M€ en cines",
+          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
+          "engagement_aprox": 3000000,
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Independence Day cumple 30 años: el discurso de Bill Pullman vuelve a ser viral en YouTube coincidiendo con el 250 aniversario de Estados Unidos",
+          "actor_pelicula": "Independence Day (1996)",
+          "motivo": "El film de Roland Emmerich celebra su 30 aniversario el mismo fin de semana que EE. UU. cumple 250 años; vídeos de primeras reacciones y retrospectivas explotan en YouTube con millones de vistas acumuladas durante el 4 de julio",
+          "url": "https://www.youtube.com/watch?v=1NejgOZSlPU",
+          "engagement_aprox": 1500000,
+          "cuentas_clave": ["@20thCentury", "@RolandEmmerich"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes con 'Fjord': el hilo viral en X que resume la racha histórica de Parásitos (2019) a 2026",
           "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
+          "motivo": "Ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo de @VRFridayMatinee con decenas de miles de interacciones es lectura obligada para la comunidad cinéfila global y tiene en jaque a toda la industria",
           "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
           "engagement_aprox": 80000,
           "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
@@ -38,69 +101,93 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "Spider-Man: Brand New Day — tráiler oficial: Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker. En cines el 31 de julio",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
+          "motivo": "718,6 M de vistas en 24 h, 1.100 M acumulados y primer tráiler en la historia en cruzar el billón; presenta a Sadie Sink, Jon Bernthal (Punisher) y Mark Ruffalo (Hulk) en un Spider-Man post-No Way Home",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
+          "engagement_aprox": 1100000000,
           "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
+          "titulo": "Spider-Man: Brand New Day — tráiler 2: el segundo más visto de la historia devela a Escorpión como villano principal y confirma preventas récord",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "590,8 M de vistas en la primera semana (solo superado por el tráiler 1); las preventas en EE. UU. son las mayores desde No Way Home en 2021; apertura proyectada de 180-190 M$ el 31 de julio de 2026",
+          "url": "https://www.youtube.com/watch?v=7e9EH9gdgy0",
+          "engagement_aprox": 590800000,
+          "cuentas_clave": ["@SpiderManMovie", "@Marvel", "@TomHolland1996"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "The Odyssey — tráiler oficial IMAX: Christopher Nolan lleva la epopeya de Homero a la pantalla con Matt Damon, Tom Holland y Zendaya. Estreno 17 de julio",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El primer tráiler generó 121,4 M de visualizaciones sociales en 24 horas, nuevo récord del estudio; la película se rodó íntegramente en IMAX 70mm y promete ser el evento cinematográfico del verano de 2026",
+          "url": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+          "engagement_aprox": 121400000,
+          "cuentas_clave": ["@OdysseyMovie", "@UniversalPictures", "@MattDamon"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms — tráiler oficial A24: Kane Parsons debuta en Hollywood con el film de terror basado en internet más taquillero de la historia",
+          "actor_pelicula": "Backrooms (A24)",
+          "motivo": "A24 adapta el creepypasta original de YouTube con Kane Parsons (20 años) y Chiwetel Ejiofor; abrió con $118 M mundial batiendo el récord de apertura de A24 y el de terror original; ya supera los $200 M globales",
           "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
           "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
+          "cuentas_clave": ["@A24", "@kanepixels", "@ChiwetelEjiofor"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
+          "titulo": "Shrek 5 — teaser oficial: Zendaya es la hija adolescente de Shrek y el nuevo estilo de animación divide al internet en dos bandos irreconciliables",
+          "actor_pelicula": "Shrek 5",
+          "motivo": "DreamWorks muestra por primera vez a Felicia (Zendaya) junto a Mike Myers, Cameron Diaz y Eddie Murphy; el debate entre los fans que aman el look moderno y los que echan de menos el original ocupa TikTok durante días",
+          "url": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
+          "engagement_aprox": 20000000,
+          "cuentas_clave": ["@DreamWorksAnimation", "@Zendaya"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "The Odyssey — tráiler final 4K: el tráiler más dislikeado del año (542.000 negativos) por el casting de Lupita Nyong'o como Helena de Troya",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "La polémica por el casting de Lupita Nyong'o y Elliot Page moviliza a dos bandos en X; la crítica especializada, sin embargo, sale eufórica de la premiere de Londres: 'asombroso', candidato al Oscar. Estreno 17 julio",
+          "url": "https://www.youtube.com/watch?v=vDjLbNS1b10",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@OdysseyMovie", "@LupitaNyongo", "@ChristopherNolan"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Project Hail Mary — tráiler oficial: Ryan Gosling protagoniza la mejor película de ciencia ficción de 2026 según crítica y audiencia (94 % y 95 % en RT)",
+          "actor_pelicula": "Project Hail Mary",
+          "motivo": "Phil Lord y Christopher Miller adaptan la novela de Andy Weir con Gosling como Ryland Grace; $683 M recaudados en taquilla mundial y ahora disponible en Prime Video con récord de audiencia en 47 países",
+          "url": "https://www.youtube.com/watch?v=M22UryCGX04",
+          "engagement_aprox": 12000000,
+          "cuentas_clave": ["@AmazonMGM", "@RyanGosling", "@PrimeVideo"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Focker In-Law — tráiler oficial: Ariana Grande aterroriza a Ben Stiller y Robert De Niro como negociadora del FBI en la cuarta entrega de la saga",
+          "actor_pelicula": "Focker In-Law",
+          "motivo": "Universal Pictures presenta el caótico regreso de la familia Focker con Grande como Olivia Jones; el tráiler debutó en CinemaCon 2026 y explota en YouTube; Variety lo describe como el 'fichaje del año'. Estreno 25 noviembre",
+          "url": "https://www.youtube.com/watch?v=oCZyg2H45co",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@UniversalPictures", "@ArianaGrande", "@BenStiller"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Torrente Presidente — tráiler en cines: la comedia de Santiago Segura se convierte en el cuarto mayor éxito de la historia del cine español con 30 M€",
           "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
+          "motivo": "4 millones de espectadores en España y cuarto puesto histórico en la taquilla española; el estreno en Netflix el 26 de junio relanzó la conversación en redes con la polémica del emoji panda como guinda",
           "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
           "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
+          "cuentas_clave": ["@SantiagoSegura", "@NetflixES"],
           "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
-          "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "titulo": "Fjord — tráiler: el drama moral de Cristian Mungiu con Sebastian Stan y Renate Reinsve que recibió 12 minutos de ovación en Cannes y ganó la Palma de Oro",
+          "actor_pelicula": "Fjord",
+          "motivo": "Una familia rumana evangélica emigra a Noruega y choca con su sistema judicial; 91 % en Rotten Tomatoes, 7ª Palme d'Or consecutiva para NEON y segundo máximo galardón de Cannes para Cristian Mungiu",
+          "url": "https://www.youtube.com/watch?v=o8WrR1LOCEk",
+          "engagement_aprox": 500000,
+          "cuentas_clave": ["@neonrated", "@letterboxd", "@festival_cannes"],
           "fuente": "YouTube"
         }
       ]
@@ -110,15 +197,23 @@
     "people": [
       "Tom Holland",
       "Zendaya",
-      "Kane Parsons",
+      "Matt Damon",
+      "Ryan Gosling",
+      "Lupita Nyong'o",
       "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
-      "Cristian Mungiu",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Renate Reinsve",
+      "Cristian Mungiu",
+      "Santiago Segura",
+      "Kane Parsons",
+      "Anne Hathaway",
+      "Ariana Grande",
+      "Ben Stiller",
+      "Robert De Niro",
+      "Christopher Nolan",
+      "Michael Mando",
+      "Jon Bernthal"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026"]
   }
 }
