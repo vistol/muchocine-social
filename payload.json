@@ -5,30 +5,93 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day bate todos los récords: el tráiler supera los 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
+          "motivo": "Primer tráiler cinematográfico de la historia en superar los 1.000 millones de vistas globales; acumuló 718,6 millones en las primeras 24 horas marcando un récord absoluto de todos los tiempos",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
           "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
+          "cuentas_clave": ["@MarvelStudios", "@TomHolland1996", "@Zendaya"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
-          "engagement_aprox": 30000000,
-          "cuentas_clave": ["@A24", "@kanepixels"],
+          "titulo": "Toy Story 5 supera los 800 millones de dólares y los vídeos de reacción emocional arrasan en TikTok",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "Tras abrir con 160M$ (récord de apertura de 2026), la quinta entrega de Pixar alcanza 800M$ mundiales en su tercer fin de semana; la canción de Taylor Swift 'I Knew It, I Knew You' llegó al nº1 del Billboard y los vídeos de reacción emocional inundan TikTok con cientos de millones de reproducciones",
+          "url": "https://www.instagram.com/p/DU8nXcvD7WH/",
+          "engagement_aprox": 50000000,
+          "cuentas_clave": ["@Pixar", "@TaylorSwift13", "@DisneyStudios"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "James Franco sacude TikTok con un vídeo de cámara de seguridad que muestra a un supuesto alien acechando su casa",
+          "actor_pelicula": "James Franco",
+          "motivo": "El actor de Spider-Man regresa a las redes el 13 de julio con imágenes de una supuesta criatura extraterrestre en su jardín; la cuenta @JamesFranco2319 acumula millones de seguidores en días y el debate sobre si es una campaña publicitaria o algo real colapsa X y TikTok en todo el mundo",
+          "url": "https://www.tiktok.com/@JamesFranco2319",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@JamesFranco2319"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
+          "titulo": "Enola Holmes 3: el meme de las uñas de gel victorianas de Millie Bobby Brown supera los 9 millones de vistas en TikTok",
+          "actor_pelicula": "Enola Holmes 3",
+          "motivo": "Fans detectan que Millie Bobby Brown luce manicura de gel 2026 en la Inglaterra victoriana de 1885; el post 'Enola Holmes en 1885 con uñas de gel de 2026' se vuelve viral con 9M+ vistas y la actriz responde: 'A Enola le encanta una buena manicura, como a mí'",
+          "url": "https://www.tiktok.com/@nataliecelebpulse/video/7644140974280658206",
+          "engagement_aprox": 9000000,
+          "cuentas_clave": ["@milliebobbybrown", "@netflix"],
+          "fuente": "TikTok"
+        },
+        {
+          "titulo": "Elon Musk ataca a Nolan llamándole 'racista antiblanco' por The Odyssey y el tráiler acumula 611.000 dislikes con el IMAX agotado",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El tráiler de la épica de Nolan (que estrena el 17 de julio) acumula 611K dislikes en YouTube (ratio 9:1) por el casting de Lupita Nyong'o como Helena de Troya; Musk atizó la polémica en X; pese al ruido, las primeras críticas son las mejores del año y el IMAX 70mm lleva meses agotado en todo el mundo",
+          "url": "https://x.com/odysseymovie/status/2073780095278522801",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@odysseymovie", "@elonmusk", "@UniversalPictures", "@letterboxd"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Michael, el biopic de Michael Jackson, cruza los 1.000 millones de dólares: el primero en la historia del cine biográfico en lograrlo",
+          "actor_pelicula": "Michael",
+          "motivo": "El 12 de julio la cinta de Antoine Fuqua protagonizada por Jaafar Jackson (sobrino del Rey del Pop) cruzó los 1.000 millones globales superando a Oppenheimer (975M$) y convirtiéndose en el primer biopic de la historia en alcanzar esa cifra; el hito se celebró con avalancha de posts en todas las redes",
+          "url": "https://www.instagram.com/p/DTftunfjVzD/",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@michaeljackson", "@lionsgate"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "The Batman Part II: Matt Reeves publica el 'camera test' con el nuevo Batsuit de Pattinson y anuncia el retraso al 18 de febrero de 2028",
+          "actor_pelicula": "The Batman Part II",
+          "motivo": "El 15 de julio Reeves compartió en X un 'camera test' con Pattinson bajo la lluvia y el nuevo disfraz (orejas más largas, más fiel al cómic); el vídeo acumuló 2,9 millones de vistas y 165K likes en horas; el anuncio del retraso a 2028 desata un aluvión de reacciones de fans en todo el mundo",
+          "url": "https://x.com/PopBase/status/2052525152827482378",
+          "engagement_aprox": 2900000,
+          "cuentas_clave": ["@mattreevesLA", "@PopBase", "@RobertPattinson"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Supergirl pierde 125 millones en taquilla y Milly Alcock denuncia el acoso misógino de una parte de la fandom en redes sociales",
+          "actor_pelicula": "Supergirl: Woman of Tomorrow",
+          "motivo": "Tras abrir con solo 37M$ y caer un 74% en su segundo fin de semana, la película de DC Studios apunta a pérdidas de 125M$; Alcock afrontó las críticas denunciando que el fandom tiene 'una propiedad extraña sobre los cuerpos de las mujeres'; la actriz original Helen Slater la apoyó públicamente en X",
+          "url": "https://x.com/Variety/status/2071405792008470940",
+          "engagement_aprox": 2000000,
+          "cuentas_clave": ["@MillyAlcock", "@Variety", "@DCStudios"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Obsession: la película de terror rodada con 750.000 dólares supera los 400 millones y es ya la más rentable del terror original del siglo XXI",
+          "actor_pelicula": "Obsession",
+          "motivo": "La ópera prima del youtuber Curry Barker (adquirida por Focus Features en Toronto por 14M$) supera los 400M$ globales con un presupuesto de 750.000$; Gen Z viralizó videos de reacción en TikTok con debates sobre el 'verdadero villano', siendo más rentable en ratio que Paranormal Activity y Blair Witch",
+          "url": "https://x.com/JatinTweets_/status/2060953014240960709",
+          "engagement_aprox": 1000000,
+          "cuentas_clave": ["@FocusFeatures", "@BloodyDisgusting"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Tom Holland lanza el 'Odyssey Challenge' en Letterboxd: por primera vez en la historia los fans pueden registrar en qué formato vieron una película",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El actor animó a los fans a documentar en Letterboxd el formato (IMAX 70mm, 35mm, digital) en el que verán The Odyssey, que estrena el 17 de julio; las entradas IMAX 70mm se agotaron meses antes, forzando a fans a viajar cientos de kilómetros; Letterboxd habilitó una función de registro de formato nunca vista antes",
+          "url": "https://x.com/letterboxd/status/2064017051337765010",
+          "engagement_aprox": 500000,
+          "cuentas_clave": ["@letterboxd", "@TomHolland1996", "@odysseymovie"],
           "fuente": "X"
         }
       ]
@@ -38,70 +101,94 @@
       "label": "Estrenos y tráilers",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
+          "titulo": "Spider-Man: Brand New Day — tráiler oficial: Tom Holland y Zendaya regresan en el UCM donde nadie recuerda a Peter Parker, el 31 de julio",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
+          "motivo": "Tom Holland y Zendaya regresan en el UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink como nueva Spider-Woman, Jon Bernthal y Mark Ruffalo; el tráiler batió el récord histórico de vistas en YouTube acumulando más de 1.000 millones de reproducciones",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
           "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
+          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya", "@MarvelStudios"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
-          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
+          "titulo": "The Odyssey — tráiler de cuenta atrás: la épica de Christopher Nolan con Matt Damon como Odiseo abre mañana 17 de julio en IMAX 70mm",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El épico de 250M$ adaptando a Homero con un reparto de ensueño (Damon, Zendaya, Tom Holland, Pattinson, Hathaway, Nyong'o) acumuló 121,4M de vistas en 24 horas en su primer tráiler; las entradas de IMAX 70mm llevan meses agotadas y la película estrena mañana 17 de julio",
+          "url": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
+          "engagement_aprox": 121400000,
+          "cuentas_clave": ["@odysseymovie", "@UniversalPictures", "@letterboxd"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Moana (acción real) — tráiler oficial Disney: Dwayne Johnson regresa como Maui y su peluca se convierte en el meme del verano",
+          "actor_pelicula": "Moana (acción real)",
+          "motivo": "La adaptación en acción real de Disney ya en cines desde el 10 de julio; la peluca de Dwayne Johnson como Maui se convirtió en meme viral y el actor respondió riendo 'Soy un famoso calvo, lo entiendo'; la película supera los 200M$ globales pese a las críticas mixtas",
+          "url": "https://www.youtube.com/watch?v=MDtmm30rfJM",
+          "engagement_aprox": 50000000,
+          "cuentas_clave": ["@DisneyStudios", "@TheRock"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "The Drama — tráiler oficial A24: Zendaya y Robert Pattinson en la comedia oscura que arrasó en taquilla y llega a HBO Max el 31 de julio",
+          "actor_pelicula": "The Drama",
+          "motivo": "Dirigida por Kristoffer Borgli, la comedia de A24 sobre una pareja cuya semana de boda se desmorona por una revelación inesperada logró 132M$ con solo 28M$ de presupuesto; llega a HBO Max el 31 de julio, el mismo día que Zendaya estrena Spider-Man: Brand New Day en cines",
+          "url": "https://www.youtube.com/watch?v=hYzIVQmzfy4",
           "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
+          "cuentas_clave": ["@A24", "@Zendaya", "@RobertPattinson"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
+          "titulo": "Enola Holmes 3 — tráiler oficial Netflix: Millie Bobby Brown regresa como detective en su primera gran apuesta post-Stranger Things",
+          "actor_pelicula": "Enola Holmes 3",
+          "motivo": "Primera gran apuesta de Millie Bobby Brown tras Stranger Things; acumuló 20,7 millones de vistas en sus primeros 5 días en Netflix convirtiéndose en el nº1 mundial; Enola viaja a Malta donde la boda con Lord Tewkesbury se interrumpe por el secuestro de Sherlock Holmes",
+          "url": "https://www.youtube.com/watch?v=n_pEJjq-9xQ",
+          "engagement_aprox": 20700000,
+          "cuentas_clave": ["@netflix", "@milliebobbybrown", "@HenryCavill"],
           "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
-          "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "titulo": "Minions & Monsters — tráiler oficial Illumination: los Minions se alían con los monstruos clásicos en el mayor lanzamiento animado del verano",
+          "actor_pelicula": "Minions & Monsters",
+          "motivo": "La nueva entrega de Illumination (con Christoph Waltz, Jeff Bridges y Allison Janney) abrió el fin de semana del 4 de julio con 61M$ en 5 días; generó 793M de alcance en redes sociales, el mayor de la historia de la franquicia Minions, superando incluso a Toy Story 5",
+          "url": "https://www.youtube.com/watch?v=EX8UukKBFn0",
+          "engagement_aprox": 20000000,
+          "cuentas_clave": ["@Illumination", "@UniversalPictures"],
           "fuente": "YouTube"
+        },
+        {
+          "titulo": "Toy Story 5 — Instagram oficial: Pixar celebra los 800 millones en taquilla mientras la canción de Taylor Swift sigue en el nº1 del Billboard",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "La quinta entrega de Pixar sigue arrasando en taquilla con 800M$ mundiales (apertura de 160M$ en EE.UU., récord del año); 'I Knew It, I Knew You' de Taylor Swift permanece en el nº1 del Billboard; el Toy Story Filter que transforma fotos en personajes animados arrasa en todas las redes",
+          "url": "https://www.instagram.com/p/DU8nXcvD7WH/",
+          "engagement_aprox": 15000000,
+          "cuentas_clave": ["@Pixar", "@DisneyStudios", "@TaylorSwift13"],
+          "fuente": "Instagram"
+        },
+        {
+          "titulo": "El diablo viste de Prada 2 — tráiler final: Anne Hathaway y Meryl Streep regresan el 29 de julio en Disney+ con Lady Gaga en la banda sonora",
+          "actor_pelicula": "El diablo viste de Prada 2",
+          "motivo": "20 años después del original, la secuela con Anne Hathaway, Meryl Streep, Emily Blunt y Stanley Tucci llega a Disney+ el 29 de julio; el tráiler final incluye 'Runway', canción original de Lady Gaga y Doechii que acumula millones de reproducciones en streaming antes del estreno",
+          "url": "https://www.youtube.com/watch?v=2MRMJUTZkbE",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@DisneyPlus", "@AnneHathaway", "@LadyGaga"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Evil Dead Burn — tráiler oficial: la brutal nueva entrega de la saga lleva el horror a nuevas cotas desde el 10 de julio en cines",
+          "actor_pelicula": "Evil Dead Burn",
+          "motivo": "La nueva entrega de la franquicia Evil Dead llegó a los cines el 10 de julio; sus tráilers en YouTube acumulan millones de vistas entre los fans del género de terror, con el tráiler rojo desatando debate sobre si es la más extrema de la saga",
+          "url": "https://www.youtube.com/watch?v=TnHby2cxJzs",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@EvilDead"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "The Batman Part II — 'camera test' de Robert Pattinson: Matt Reeves anuncia el retraso al 18 de febrero de 2028 junto al primer vistazo al nuevo Batsuit",
+          "actor_pelicula": "The Batman Part II",
+          "motivo": "El 15 de julio Reeves publicó en X un 'camera test' con Pattinson bajo la lluvia con el nuevo disfraz (orejas más largas, más fiel al cómic); el vídeo acumuló 2,9 millones de vistas en horas; la nueva fecha de estreno de 2028 disparó la anticipación y el debate en la comunidad de fans de DC",
+          "url": "https://x.com/PopBase/status/2052525152827482378",
+          "engagement_aprox": 2900000,
+          "cuentas_clave": ["@mattreevesLA", "@RobertPattinson", "@PopBase"],
+          "fuente": "X"
         }
       ]
     }
@@ -110,15 +197,17 @@
     "people": [
       "Tom Holland",
       "Zendaya",
-      "Kane Parsons",
-      "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
-      "Cristian Mungiu",
-      "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Matt Damon",
+      "Robert Pattinson",
+      "Millie Bobby Brown",
+      "Henry Cavill",
+      "Milly Alcock",
+      "Dwayne Johnson",
+      "Jaafar Jackson",
+      "James Franco",
+      "Anne Hathaway",
+      "Christopher Nolan"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026", "IMAX 70mm 2026"]
   }
 }
