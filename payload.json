@@ -5,103 +5,94 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day supera los 1.100 millones de vistas: el primer tráiler cinematográfico en hacer historia en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
+          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto para cualquier tráiler) y más de 1.100 millones acumulados; ningún tráiler de cine lo había logrado antes. El film de Tom Holland y Zendaya abre en cines el 31 de julio.",
+          "url": "https://www.youtube.com/watch?v=8TZMtslA3UY",
+          "engagement_aprox": 1100000000,
+          "cuentas_clave": ["@SpiderManMovie", "@MarvelStudios"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
-          "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
+          "titulo": "Toy Story 5 supera los 890 millones de dólares y 711 millones de interacciones en redes: el mayor éxito de Pixar en la historia",
+          "actor_pelicula": "Toy Story 5",
+          "motivo": "La película de Pixar acumula 711 millones de interacciones en TikTok, YouTube, Instagram, X y Facebook — 21% por encima de la norma del género animado — y ya ha superado los 890 millones de dólares en taquilla mundial, siendo el mayor estreno de la saga.",
+          "url": "https://www.youtube.com/watch?v=c51ND9Hdbw0",
+          "engagement_aprox": 400000000,
+          "cuentas_clave": ["@Pixar", "@TaylorSwift13"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "El tráiler de El Diablo Viste a la Moda 2 bate el récord histórico de 20th Century Studios con 222 millones de vistas en 24 horas",
+          "actor_pelicula": "The Devil Wears Prada 2",
+          "motivo": "El regreso de Meryl Streep, Anne Hathaway y Emily Blunt genera 222 millones de vistas en su primer día, récord absoluto del estudio; la película suma ya 677 millones de dólares en taquilla y llega a Disney+ el 29 de julio.",
+          "url": "https://www.youtube.com/watch?v=e9HXmMnUEdE",
+          "engagement_aprox": 222000000,
+          "cuentas_clave": ["@Disney", "@AnneHathaway"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Taylor Swift lanza 'I Knew It, I Knew You' para Toy Story 5 y debuta #1 en el Billboard Hot 100: récord de streaming en Spotify y Apple Music",
+          "actor_pelicula": "Toy Story 5 / Taylor Swift",
+          "motivo": "El tema country-pop escrito y grabado en 8 horas tras ver un pase privado del film debuta #1 en el Hot 100 (15ª vez para Swift), primer #1 de Pixar en la historia, y bate récords de streaming diario femenino en Spotify; el hashtag ToyStorySwift arrasa en TikTok.",
+          "url": "https://www.youtube.com/watch?v=hDU4GB1PTxc",
+          "engagement_aprox": 150000000,
+          "cuentas_clave": ["@TaylorSwift13", "@Pixar"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "The Super Mario Galaxy Movie: primera película de 2026 en superar los 1.000 millones de dólares con un alcance social de 775 millones",
+          "actor_pelicula": "The Super Mario Galaxy Movie",
+          "motivo": "Illumination y Nintendo llevan a la franquicia Mario por encima de los 2.340 millones de dólares en solo dos películas; el alcance social del film supera en un 21% la norma del género animado con 775 millones de interacciones en TikTok, YouTube, Facebook, X e Instagram.",
+          "url": "https://www.youtube.com/watch?v=rVr8uisvLpg",
+          "engagement_aprox": 100000000,
+          "cuentas_clave": ["@Illumination", "@Nintendo"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "La Odisea de Christopher Nolan abre con hasta 120 millones de dólares domésticos: espectadores cruzan el país para ver el primer IMAX 70mm total de la historia",
+          "actor_pelicula": "La Odisea (The Odyssey)",
+          "motivo": "Estreno este fin de semana (17-20 jul.) con 97% en Rotten Tomatoes y proyecciones de 120M$ doméstico / 200M$+ global. El furor por el IMAX 70mm llena salas a las 2 AM, impulsa compras de entradas con meses de antelación y genera miles de reseñas virales en X e Instagram que la llaman 'la mejor película de Nolan'.",
+          "url": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+          "engagement_aprox": 50000000,
+          "cuentas_clave": ["@UniversalPics", "@NolanFans"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "Backrooms de A24: Kane Parsons, el youtuber de 20 años, dirige el mayor éxito de terror del año con 359 millones de dólares — el meme viral del 'Backrooms Jockey' explota en TikTok",
+          "actor_pelicula": "Backrooms",
+          "motivo": "La adaptación del creepypasta de YouTube supera los 359M$ mundiales y el meme del 'Backrooms Jockey' en salas de cine (espectadores que gritan el nombre del personaje) arrastra millones de vistas en TikTok, convirtiendo cada proyección en un evento social espontáneo.",
+          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
           "engagement_aprox": 30000000,
           "cuentas_clave": ["@A24", "@kanepixels"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "El fracaso viral de Moana live-action: el TikTok de la escena del 'You're Welcome' con pantalla verde hunde la película con 39% en Rotten Tomatoes y solo 43 millones en su apertura",
+          "actor_pelicula": "Moana (2026)",
+          "motivo": "La apertura de apenas 43M$ contra un presupuesto de 250M$ desata un tsunami de críticas en TikTok; la escena de Dwayne Johnson con efectos de pantalla verde genera miles de comentarios virales de 'peor que el original', convirtiéndola en el debate más polarizador del fin de semana en redes.",
+          "url": "https://www.tiktok.com/discover/moana-live-action-backlash",
+          "engagement_aprox": 10000000,
+          "cuentas_clave": ["@Disney", "@TheRock"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "estrenos",
-      "label": "Estrenos y tráilers",
-      "posts": [
-        {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
-          "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
+          "titulo": "Evil Dead Burn: las reacciones virales de los fans del terror convierten la 'masacre imparable' de Sébastien Vanicek en el must-see de julio",
+          "actor_pelicula": "Evil Dead Burn",
+          "motivo": "Con 30M$+ recaudados en su primer fin de semana sobre un presupuesto de 20M$, los críticos la describen como 'una masacre despiadada e imparable'. Los vídeos de reacciones en sala y los reviews de YouTube se vuelven virales en la comunidad del terror, agotando entradas en proyecciones de medianoche.",
+          "url": "https://www.youtube.com/watch?v=TnHby2cxJzs",
+          "engagement_aprox": 5000000,
+          "cuentas_clave": ["@EvilDeadMovie"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
-          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
-          "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
-          "fuente": "YouTube"
-        },
-        {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
-          "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
-        {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
+          "titulo": "Fjord gana la Palma de Oro en Cannes 2026 y NEON hace historia con su séptima Palme d'Or consecutiva: el hilo viral en X que lo celebra",
           "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
+          "motivo": "El drama de Cristian Mungiu con Sebastian Stan y Renate Reinsve se alza con la Palma de Oro de la 79ª edición; NEON encadena 7 Palmas de Oro seguidas (de Parásitos a Fjord, 2019-2026), un récord sin precedentes que el anuncio de Letterboxd en X convierte en viral con cientos de miles de interacciones cinéfilas.",
           "url": "https://x.com/letterboxd/status/2058272365474185316",
           "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
+          "cuentas_clave": ["@letterboxd", "@neonrated", "@festival_cannes"],
           "fuente": "X"
-        },
-        {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
-        {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
-          "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
-          "fuente": "YouTube"
         }
       ]
     }
@@ -110,15 +101,20 @@
     "people": [
       "Tom Holland",
       "Zendaya",
+      "Taylor Swift",
+      "Matt Damon",
+      "Anne Hathaway",
+      "Meryl Streep",
+      "Emily Blunt",
       "Kane Parsons",
-      "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
+      "Dwayne Johnson",
       "Cristian Mungiu",
       "Sebastian Stan",
-      "Michael B. Jordan",
-      "Santiago Segura"
+      "Renate Reinsve",
+      "Christopher Nolan",
+      "Chris Pratt",
+      "Chiwetel Ejiofor"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026"]
   }
 }
