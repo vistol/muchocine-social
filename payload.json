@@ -5,103 +5,94 @@
       "label": "Lo más viral",
       "posts": [
         {
-          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar los 1.000 millones de vistas en YouTube",
+          "titulo": "Spider-Man: Brand New Day — primer tráiler de la historia en superar 1.000 millones de vistas en YouTube",
           "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y ya ha cruzado los 1.000 millones — ningún tráiler cinematográfico lo había logrado antes",
+          "motivo": "718,6 millones de vistas en las primeras 24 horas (récord absoluto) y primer tráiler cinematográfico en cruzar los 1.000 millones; superó el anterior récord del tráiler de Deadpool & Wolverine (365M en 24h) y el de GTA VI (475M)",
           "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
           "engagement_aprox": 1000000000,
           "cuentas_clave": ["@SpiderManMovie", "@Marvel"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram con más de 1M de likes en 24 horas",
+          "titulo": "Spider-Man: Brand New Day — Tráiler 2: el segundo más visto de la historia con 590 millones de vistas en su primera semana",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "El segundo tráiler batió otro récord histórico con 590,8M de vistas en su primera semana (2.º mayor debut de tráiler de todos los tiempos); Tom Holland y Zendaya vuelven en un UCM donde nadie recuerda a Peter Parker",
+          "url": "https://www.youtube.com/watch?v=7e9EH9gdgy0",
+          "engagement_aprox": 590000000,
+          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
+          "fuente": "YouTube"
+        },
+        {
+          "titulo": "'Backrooms Jockey': el nuevo meme de sala de cine arrasa en TikTok e Instagram — la nueva 'Chicken Jockey' de 2026",
           "actor_pelicula": "Backrooms (A24)",
-          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme viral de The Minecraft Movie; el film de Kane Parsons supera ya $250M en taquilla mundial",
-          "url": "https://www.tiktok.com/en/trending/detail/the-backrooms-movie-confirmed",
+          "motivo": "Espectadores gritan '¡BACKROOMS JOCKEY!' en proyecciones replicando el meme de The Minecraft Movie; el film de Kane Parsons (20 años) lleva 384M$ en taquilla y es el mayor éxito de A24 en la historia del cine independiente",
+          "url": "https://www.tiktok.com/@a24/video/7639759698673093901",
           "engagement_aprox": 30000000,
           "cuentas_clave": ["@A24", "@kanepixels"],
           "fuente": "TikTok"
         },
         {
-          "titulo": "NEON encadena 7 Palmas de Oro consecutivas en Cannes: el hilo viral en X que resume la racha histórica",
-          "actor_pelicula": "Fjord / NEON Films",
-          "motivo": "De Parásitos (2019) a Fjord (2026), ninguna distribuidora había ganado 7 Palme d'Or seguidas; el hilo se vuelve viral con decenas de miles de interacciones en la comunidad cinéfila",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 80000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated", "@letterboxd"],
-          "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "estrenos",
-      "label": "Estrenos y tráilers",
-      "posts": [
-        {
-          "titulo": "Spider-Man: Brand New Day — tráiler oficial: estreno en cines el 31 de julio de 2026",
-          "actor_pelicula": "Spider-Man: Brand New Day",
-          "motivo": "Tom Holland y Zendaya regresan en un UCM donde nadie recuerda a Peter Parker; también aparecen Sadie Sink, Jon Bernthal y Mark Ruffalo",
-          "url": "https://www.youtube.com/watch?v=Tt5F0DQoWJA",
-          "engagement_aprox": 1000000000,
-          "cuentas_clave": ["@SpiderManMovie", "@TomHolland1996", "@Zendaya"],
-          "fuente": "YouTube"
-        },
-        {
-          "titulo": "Backrooms — tráiler oficial A24: el terror nacido en internet llega a la gran pantalla",
-          "actor_pelicula": "Backrooms",
-          "motivo": "A24 adapta el creepypasta más famoso de YouTube con el debutante Kane Parsons (20 años) y Chiwetel Ejiofor; ya en cines desde el 29 de mayo con $250M recaudados",
-          "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
+          "titulo": "El tráiler oficial de 'The Odyssey' de Nolan supera los 600.000 dislikes — el segundo más odiado de Hollywood",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "El countdown trailer de Universal acumula 600k dislikes frente a 68k likes (ratio 9:1), la segunda peor ratio de Hollywood tras Snow White; el casting y el diálogo moderno ('pining for a daddy', 'Let's goooo') incendian X y TikTok",
+          "url": "https://www.youtube.com/watch?v=9Q6r0ax5CKE",
           "engagement_aprox": 25000000,
-          "cuentas_clave": ["@A24", "@ChiwetelEjiofor"],
+          "cuentas_clave": ["@UniversalPictures"],
           "fuente": "YouTube"
         },
         {
-          "titulo": "Torrente Presidente — tráiler en cines: el fenómeno español del año con 30 millones de euros en taquilla",
-          "actor_pelicula": "Torrente Presidente",
-          "motivo": "La comedia de Santiago Segura logra 4 millones de espectadores y se convierte en el cuarto mayor éxito de taquilla de la historia del cine español",
-          "url": "https://www.youtube.com/watch?v=mMbhTWubpqs",
-          "engagement_aprox": 2000000,
-          "cuentas_clave": ["@SantiagoSegura"],
+          "titulo": "Messi y Tom Holland juntos en el promo viral de Spider-Man — 'la colaboración que nadie esperaba pero todos necesitaban'",
+          "actor_pelicula": "Spider-Man: Brand New Day",
+          "motivo": "Sony lanzó un corto con Lionel Messi (en pleno Mundial 2026) y Tom Holland que se volvió viral en horas: el Balón de Oro visita a Peter Parker en Nueva York, acumulando millones de visualizaciones en YouTube, X e Instagram en menos de un día",
+          "url": "https://www.youtube.com/watch?v=2bTg58qz-1Q",
+          "engagement_aprox": 20000000,
+          "cuentas_clave": ["@SpiderManMovie", "@InterMiamiCF"],
           "fuente": "YouTube"
-        }
-      ]
-    },
-    {
-      "id": "festivales",
-      "label": "Festivales",
-      "posts": [
+        },
         {
-          "titulo": "Fjord gana la Palma de Oro en Cannes 2026: Cristian Mungiu hace historia con su segundo máximo galardón",
-          "actor_pelicula": "Fjord",
-          "motivo": "El drama rumano-noruego con Sebastian Stan y Renate Reinsve gana la Palme d'Or en la 79ª edición del Festival de Cannes; Letterboxd lo anuncia en X con gran repercusión",
-          "url": "https://x.com/letterboxd/status/2058272365474185316",
-          "engagement_aprox": 200000,
-          "cuentas_clave": ["@letterboxd", "@festival_cannes"],
+          "titulo": "Project Hail Mary llega a Prime Video y el alien Rocky conquista TikTok con Q&As en vivo y miles de cosplays",
+          "actor_pelicula": "Project Hail Mary",
+          "motivo": "Tras recaudar 683M$ en cines (mayor éxito de Amazon MGM Studios), el film de Ryan Gosling aterriza en Prime Video el 3 de julio; el alien Rocky —títere bunraku con su propio TikTok Live— se convierte en el personaje más querido del año",
+          "url": "https://x.com/projecthailmary/status/2036503304881246320",
+          "engagement_aprox": 12000000,
+          "cuentas_clave": ["@projecthailmary", "@PrimeVideo"],
           "fuente": "X"
         },
         {
-          "titulo": "7 Palmas de Oro consecutivas para NEON: la racha histórica de Parásitos a Fjord en un hilo viral",
-          "actor_pelicula": "Fjord / NEON",
-          "motivo": "Hilo viral en X detallando las 7 Palme d'Or de NEON desde 2019, una racha sin precedentes en la historia de Cannes que tiene en jaque a toda la industria",
-          "url": "https://x.com/VRFridayMatinee/status/2058412771428204815",
-          "engagement_aprox": 60000,
-          "cuentas_clave": ["@VRFridayMatinee", "@neonrated"],
+          "titulo": "'Grande-Man': Ariana Grande 'petal' vs Spider-Man el 31 de julio — el nuevo Barbenheimer arrasa en X, TikTok e Instagram",
+          "actor_pelicula": "Spider-Man: Brand New Day / petal (Ariana Grande)",
+          "motivo": "El álbum 'petal' de Ariana Grande y Spider-Man: Brand New Day se estrenan el mismo día 31 de julio; Pop Crave lo anuncia y el meme 'Grande-Man' se apodera de las redes con debates '¿cuál primero?' y planes de doble-estreno",
+          "url": "https://x.com/PopCrave/status/2049209425731137791",
+          "engagement_aprox": 8000000,
+          "cuentas_clave": ["@PopCrave", "@ArianaGrande", "@SpiderManMovie"],
           "fuente": "X"
-        }
-      ]
-    },
-    {
-      "id": "streaming",
-      "label": "Streaming",
-      "posts": [
+        },
         {
-          "titulo": "Torrente Presidente llega a Netflix el 26 de junio: Netflix España anuncia el estreno oficial en streaming",
+          "titulo": "Torrente Presidente ya disponible en Netflix España — el mayor éxito del cine español de 2026 llega al streaming",
           "actor_pelicula": "Torrente Presidente",
-          "motivo": "El mayor éxito del cine español de 2026 (30M€ y 4M de espectadores) aterriza en Netflix el 26 de junio; el anuncio oficial dispara la expectación en redes sociales en España",
+          "motivo": "Tras arrasar en cines con 28M€ y 4 millones de espectadores (4.º mayor éxito de la historia del cine español), la comedia de Santiago Segura llega a Netflix; el anuncio oficial dispara la expectación en redes sociales en España",
           "url": "https://www.youtube.com/watch?v=DoqtgE8FrF0",
-          "engagement_aprox": 3000000,
-          "cuentas_clave": ["@NetflixES"],
+          "engagement_aprox": 2000000,
+          "cuentas_clave": ["@NetflixES", "@SantiagoSegura"],
           "fuente": "YouTube"
+        },
+        {
+          "titulo": "Fjord de Cristian Mungiu gana la Palma de Oro en Cannes 2026 — NEON hace historia con su 7.ª Palme d'Or consecutiva",
+          "actor_pelicula": "Fjord",
+          "motivo": "Letterboxd anuncia la adquisición de Fjord por NEON y la comunidad cinéfila explota en X: es la 7.ª Palme d'Or consecutiva de NEON (de Parásitos a Fjord), una racha sin precedentes en la historia de Cannes protagonizada por Sebastian Stan y Renate Reinsve",
+          "url": "https://x.com/letterboxd/status/1921964511671595332",
+          "engagement_aprox": 500000,
+          "cuentas_clave": ["@letterboxd", "@neonrated"],
+          "fuente": "X"
+        },
+        {
+          "titulo": "Nolan 'hace una mueca de dolor' ante la cita viral de Matt Damon sobre el futuro del cine — el debate explota en X",
+          "actor_pelicula": "The Odyssey",
+          "motivo": "The Hollywood Reporter revela que Nolan rechazó públicamente el 'derrotismo' del comentario viral de Matt Damon sobre el futuro del cine en salas; el debate sobre la supervivencia del blockbuster IMAX incendia X con cientos de miles de interacciones",
+          "url": "https://x.com/THR/status/2076879400189002004",
+          "engagement_aprox": 300000,
+          "cuentas_clave": ["@THR", "@UniversalPictures"],
+          "fuente": "X"
         }
       ]
     }
@@ -111,14 +102,16 @@
       "Tom Holland",
       "Zendaya",
       "Kane Parsons",
-      "Chiwetel Ejiofor",
-      "Renate Reinsve",
-      "Mark Fischbach",
+      "Christopher Nolan",
+      "Matt Damon",
+      "Ryan Gosling",
       "Cristian Mungiu",
       "Sebastian Stan",
-      "Michael B. Jordan",
+      "Renate Reinsve",
+      "Ariana Grande",
+      "Lionel Messi",
       "Santiago Segura"
     ],
-    "festivals": ["Cannes 2026", "Premios Oscar 2026"]
+    "festivals": ["Cannes 2026"]
   }
 }
